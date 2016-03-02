@@ -1,13 +1,9 @@
 #29 Feb- 7 Feb 2016
 
 
-1)Clustering of Nicks for tracking Nick Changes
-
-
-1.1) Collapse known nick changes
-
-
-1.2) Cluster based on alphabets and sequence of characters
+1) Clustering of Nicks for tracking Nick Changes
+* Collapse known nick changes
+* Cluster based on alphabets and sequence of characters
 
 
 2) Communication Activity Graph for conversations in time-series format
@@ -20,12 +16,8 @@
 
 
 5) Aggregate Graph
-
-
-5.1) Degree distribution on nodes
-
-
-5.2) Community detection - Infomaps
+* Degree distribution on nodes
+* Community detection - Infomaps
 
 
 6) Keyword digest for each user over a random time period (validation for community detection)
@@ -35,15 +27,9 @@
 
 
 8) Statistical distributions for
-
-
-8.1) Edge Refresh Time
-
-
-8.2) Conversation Refresh Time
-
-
-8.3) Length of Conversation
+* Edge Refresh Time
+* Conversation Refresh Time
+* Length of Conversation
 
 
 9)Library versions of existing code base.
