@@ -15,12 +15,12 @@ The objective of this project is to utilize social network analysis principles t
 IRCLogParser aims to cover some of the most prevalent issues and topics in social networking. It can be used to track the community of experts on channels, form different types of graphs for making predictive models, track the nickname changes of users, and assign weights based on the activeness or response time of each user on a particular channel. 
 
 
-1. Heat Map
+1) Heat Map
 
 
 Heat Map for a particular IRC log of a day provides us information about the total number of meesages transmitted in a certain amount of time which we assign as 30 minutes. For a day we then obtain 48 bins of 30 mins each with each bin consisting of a number which is equal to the total message transmitted between any pair of users on the channel in that bin time frame. This is very useful as it can help us make predictions of the probability of a query being answered at a particular time of the day.
 
-2. Aggregate and Temporal Graphs
+2) Aggregate and Temporal Graphs
 
 
 This is a simple weighted directed graph with users as nodes and an directed edge between two users standing for the number of message sent from one user to another. The word 'aggregate' comes from the fact that this graph is for the whole year of a particular IRC channel. This graph also gives us information about the degree distribution of each node i.e the number of messages sent(out-degree) and received(in-degree) by a user. It also uses algorithms such as InfoMaps to detect the community of experts on an educational channel. Temporal Graphs are produced on a per-day basis and have edges between users for every message that is transmitted with the edge weight being the time at which the message was transmitted. This can be useful for analyzing the conversation and response time behaviors between two or more users.
