@@ -19,7 +19,7 @@ IRCLogParser aims to cover some of the most prevalent issues and topics in socia
 Heat Map for a particular IRC log of a day provides us information about the total number of meesages transmitted in a certain amount of time which we assign as 30 minutes. For a day we then obtain 48 bins of 30 mins each with each bin consisting of a number which is equal to the total message transmitted between any pair of users on the channel in that bin time frame. This is very useful as it can help us make predictions of the probability of a query being answered at a particular time of the day.
 
 2. Aggregate and Temporal Graphs
-This is a simple weighted directed graph with users as nodes and an directed edge between two users standing for the number of message sent from one user to another. The word 'aggregate' comes from the fact that this graph is for the whole year of a particular IRC channel. Analysis of this graph is little difficult due to the large number of edges between different users. Temporal Graphs are produced on a per-day basis and have edges between users for every message that is transmitted with the edge weight being the time at which the message was transmitted. This can be useful for analyzing the conversation and response time behaviors between two or more users.
+This is a simple weighted directed graph with users as nodes and an directed edge between two users standing for the number of message sent from one user to another. The word 'aggregate' comes from the fact that this graph is for the whole year of a particular IRC channel. This graph also gives us information about the degree distribution of each node i.e the number of messages sent(out-degree) and received(in-degree) by a user. It also uses algorithms such as InfoMaps to detect the community of experts on an educational channel. Temporal Graphs are produced on a per-day basis and have edges between users for every message that is transmitted with the edge weight being the time at which the message was transmitted. This can be useful for analyzing the conversation and response time behaviors between two or more users.
 
 3. Sliding Window Graphs
 These graphs are not fixed and the time from whoch to which we want the grpah can be decided through the IRCLogParser interface. ifferent from to times output different graphs. In other words the collection of all these graphs can be termed as the aggregate graph. These graphs are very useful for doing a per-day or a per-our analysis of the IRC chat logs.
@@ -29,3 +29,11 @@ These graphs are produced after assigning users different groups which are colle
 
 5. Nickname Change Graph
 This graph can be used to track the patterns in the nickname changes of users on an IRC channel and for tracking the same nicknames on different channels. This also helps in knowing about a users interests and his degree of activeness on a particular channel. 
+
+6. Statistical Distribtuions
+6.1 Edge refresh time
+This is the average of the difference between the response times in a conversation between two users
+6.2 Conversation Refresh time
+This is the time when one conversation ended between a pair of users and another began between the same user
+6.3 Length of conversation
+The length of time two users communicate with each other
