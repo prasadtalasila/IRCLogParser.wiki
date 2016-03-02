@@ -1,4 +1,4 @@
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_4_10_2013_conversation.png]]
+1. [[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_4_10_2013_conversation.png]]
 
 
 
@@ -64,3 +64,7 @@ This is the time when one conversation ended between a pair of users and another
 
 
 The length of time two users communicate with each other
+
+1. 
+
+2.
