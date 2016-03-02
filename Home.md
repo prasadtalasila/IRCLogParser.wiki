@@ -41,6 +41,8 @@ These graphs are produced after assigning users different groups which are colle
 
 This graph can be used to track the patterns in the nickname changes of users on an IRC channel and for tracking the same nicknames on different channels. This also helps in knowing about a users interests and his degree of activeness on a particular channel. 
 
+[[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_1_2_2013_nickchanges.png]]
+
 6) Statistical Distribtuions
 
 
