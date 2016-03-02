@@ -63,6 +63,3 @@ This is the time when one conversation ended between a pair of users and another
 
 
 The length of time two users communicate with each other
-
-1. 
-2.
