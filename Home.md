@@ -11,8 +11,7 @@ The objective of this project is to utilize social network analysis principles t
 
 
 
-#What Goals Can IRCLogParser Accomplish?
-IRCLogParser aims to cover some of the most prevalent issues and topics in social networking. It can be used to track the community of experts on channels, form different types of graphs for making predictive models, track the nickname changes of users, and assign weights based on the activeness or response time of each user on a particular channel. 
+#IRC Log Analysis Techniques
 
 1) Heat Map
 
@@ -64,3 +63,8 @@ This is the time when one conversation ended between a pair of users and another
 
 
 The length of time two users communicate with each other
+
+
+#What Goals Can IRCLogParser Accomplish?
+
+IRCLogParser aims to cover some of the most prevalent issues and topics in social networking. It can be used to track the community of experts on channels, form different types of graphs for making predictive models, track the nickname changes of users, and assign weights based on the activeness or response time of each user on a particular channel. 
