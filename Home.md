@@ -1,4 +1,4 @@
-1. [[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_4_10_2013_conversation.png]]
+[[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_4_10_2013_conversation.png]]
 
 
 
@@ -19,6 +19,7 @@ IRCLogParser aims to cover some of the most prevalent issues and topics in socia
 
 
 Heat Map for a particular IRC log of a day provides us information about the total number of meesages transmitted in a certain amount of time which we assign as 30 minutes. For a day we then obtain 48 bins of 30 mins each with each bin consisting of a number which is equal to the total message transmitted between any pair of users on the channel in that bin time frame. This is very useful as it can help us make predictions of the probability of a query being answered at a particular time of the day.
+
 2. Aggregate and Temporal Graphs
 
 
