@@ -4,19 +4,21 @@
 
 # What is IRCLogParser?
 
-In the field of social networking there exists a social structure which consists of social actors (individuals, groups or organisations) and the interactions between these actors. The social network perspective provides a set of methods for analyzing the observed entities, dynamics and patterns in a social structure. This marks the emergence of the field of social network analysis which is now one of the major paradigms in contemporary sociology, and is also employed in a number of other social and formal sciences. 
+In the field of social networking there exists a social structure which consists of various social actors (individuals, groups or organisations) along with the interactions between these actors. The social network perspective provides a complete set of methods for analyzing the observed entities, dynamics and patterns in a social structure. It marks the emergence of the field of social network analysis which is now one of the major paradigms in contemporary sociology, and is also employed in a number of other social and formal sciences. 
 
 
-The objective of this project is to utilize social network analysis principles to examine the relationships between actors on the Internet Relay Chat(IRC) social networking service. The IRCLogParser is an application that accepts IRC log files from different channels and parses them to analyse the interactions between IRC users. The study of these interactions on different levels helps us in deriving the local and global communication patterns between users on different channels. The parser draws its inspiration from various fields such as data mining, graph theory and inferential modeling to form predictive models that can help us in understanding certain intricate characteristics of a social network. This involves analyzing graphs with IRC users(nodes) and their connections(edges), to study the details about various network properties such as density, size, node centrality, degree, connectedness etc.
+The objective of this project is to utilize social network analysis techniques to examine the relationships between actors on the Internet Relay Chat(IRC) social networking service. The IRCLogParser is an application that accepts IRC log files from different channels and parses them to analyse the principles of interaction between IRC users. Study of these interactions on different levels helps us in deriving the local and global communication patterns between users on different channels. Therefore, IRCLogParser draws its inspiration from various fields such as data mining, graph theory and inferential modeling in order to form predictive models that help in understanding certain intricate characteristics of a social network. This involves analyzing graphs with IRC users(nodes) and their connections(edges), to study the details about various network graph properties such as density, size, node centrality, degree, connectedness etc.
 
 
 
 #IRC Log Analysis Techniques
 
+This section consists of different analysis procedures that are used by our IRCLogParser for examining the user interactions from different IRC channels.
+
 1) Heat Map
 
 
-Heat Map for a particular IRC log of a day provides us information about the total number of meesages transmitted in a certain amount of time which we assign as 30 minutes. For a day we then obtain 48 bins of 30 mins each with each bin consisting of a number which is equal to the total message transmitted between any pair of users on the channel in that bin time frame. This is very useful as it can help us make predictions of the probability of a query being answered at a particular time of the day.
+Heat Map of an IRC channel provides us with information about the total number of messages that were transmitted in a certain amount of time i.e. 30 minutes in our case. Hence, for a day we obtain 48 bins of 30 minutes each with each bin consisting of a number equal to the total messages transmitted between any pair of users on the channel in that time frame (30 mins). Heat Maps are very useful as they assist us in making predictions about the probability of a query being answered or a reply being sent during a particular time period of a day.
 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/heatmap.png]]
 
