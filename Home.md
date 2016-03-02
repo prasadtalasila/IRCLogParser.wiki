@@ -25,24 +25,24 @@ Heat Map of an IRC channel provides us with information about the total number o
 2) Aggregate and Temporal Graphs
 
 
-This is a simple weighted directed graph with users as nodes and an directed edge between two users standing for the number of message sent from one user to another. The word 'aggregate' comes from the fact that this graph is for the whole year of a particular IRC channel. This graph also gives us information about the degree distribution of each node i.e the number of messages sent(out-degree) and received(in-degree) by a user. It also uses algorithms such as InfoMaps to detect the community of experts on an educational channel. Temporal Graphs are produced on a per-day basis and have edges between users for every message that is transmitted with the edge weight being the time at which the message was transmitted. This can be useful for analyzing the conversation and response time behaviors between two or more users.
+These are simple-weighted directed graphs with IRC channel users drawn as nodes and a directed edge drawn between two users symbolizing the number of message sent from a user to another. The graph is 'aggregate' as it can be drawn and analysed for a whole year. Aggregate graphs give us facts and figures about the degree distribution of each node i.e the number of messages sent(out-degree) and received(in-degree) by a user, and they can also use algorithms such as InfoMaps to detect the community of experts on an educational channel. On the other hand, temporal graphs are produced on a per-day basis and have edges between users for every message being transmitted with the edge weight being equal to time at which the message was transmitted. This can be useful for analyzing the conversation and response time behaviors between two or more users on any IRC channel.
 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_1_6_2013_simpledirectedgraph.png]]
 
 3) Sliding Window Graphs
 
 
-These graphs are not fixed and the time from whoch to which we want the grpah can be decided through the IRCLogParser interface. ifferent from to times output different graphs. In other words the collection of all these graphs can be termed as the aggregate graph. These graphs are very useful for doing a per-day or a per-our analysis of the IRC chat logs.
+These graphs are not fixed or bound by time frames and can be produced for any time period. We just need to specify that time period through the IRCLogParser interface. We can thus say that the union of all Sliding Window Graphs for a particular year can be termed as an Aggregate Graph. These graphs are very useful for performing per-day or per-hour analysis of the IRC chat logs.
 
 4) Communication Activity Graph
 
 
-These graphs are produced after assigning users different groups which are collection of those users that interact the most amongst each other. For example if a group has users A, B and C in it, then for every do infront of A it represents a message sent to either B or C. This provides a very ribust visualzation and tells us a lot more about the relationships between set of users and the strength of the relationship based on the number of dots between each user in a group.
+These graphs are produced after assigning users to different groups that are basically just collections of users that interact the most among each other on a channel. If a group has users A, B and C in it, then every dot in front of A represents a message sent to either B or C. This provides a very robust and clear visualization of the IRC social network and tells us a lot about the strengths of relationship between different users on a channels.
 
 5) Nickname Change Graph
 
 
-This graph can be used to track the patterns in the nickname changes of users on an IRC channel and for tracking the same nicknames on different channels. This also helps in knowing about a users interests and his degree of activeness on a particular channel. 
+This graph can be used to track the patterns of the nickname changes of various different users on an IRC channel. It also records the nicknames of the same users active on different channels. These graphs are useful for gauging a particular user's interests and his degree of activeness on a particular channel. 
 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_1_2_2013_nickchanges.png]]
 
@@ -52,21 +52,21 @@ This graph can be used to track the patterns in the nickname changes of users on
 6.1 Edge refresh time
 
 
-This is the average of the difference between the response times in a conversation between two users
+This refers to the average of the difference between response times in a conversation between two users.
 
 
 6.2 Conversation Refresh time
 
 
-This is the time when one conversation ended between a pair of users and another began between the same user
+For a pair of users, this refers to the time when one conversation ends and another one begins.
 
 
 6.3 Length of conversation
 
 
-The length of time two users communicate with each other
+The length of time for which two users communicate with each other.
 
 
 #What Goals Can IRCLogParser Accomplish?
 
-IRCLogParser aims to cover some of the most prevalent issues and topics in social networking. It can be used to track the community of experts on channels, form different types of graphs for making predictive models, track the nickname changes of users, and assign weights based on the activeness or response time of each user on a particular channel. 
+IRCLogParser aims to cover some of the most prevalent issues and topics in social networking. It can be used to track the community of experts on channels, form different types of graphs for making predictive models, track the nickname changes of users, and assign weights based on the activeness or response times for each user on a particular IRC channel. 
