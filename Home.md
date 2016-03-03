@@ -46,7 +46,7 @@ This graph can be used to track the patterns of the nickname changes of various 
 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_1_2_2013_nickchanges.png]]
 
-6) Statistical Distribtuions
+6) Statistical Distributions
 
 
 6.1 Edge refresh time - This refers to the average of the difference between response times in a conversation between two users.
