@@ -1,4 +1,4 @@
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_4_10_2013_conversation.png]]
+[[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/kubuntu-devel_4_10_2013_conversation.png]]
 
 
 
@@ -20,14 +20,14 @@ This section consists of different analysis procedures that are used by our IRCL
 
 Heat Map of an IRC channel provides us with information about the total number of messages that were transmitted in a certain amount of time i.e. 30 minutes in our case. Hence, for a day we obtain 48 bins of 30 minutes each with each bin consisting of a number equal to the total messages transmitted between any pair of users on the channel in that time frame (30 mins). Heat Maps are very useful as they assist us in making predictions about the probability of a query being answered or a reply being sent during a particular time period of a day.
 
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/heatmap.png]]
+[[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/heatmap.png]]
 
 2) Aggregate and Temporal Graphs
 
 
 These are simple-weighted directed graphs with IRC channel users drawn as nodes and a directed edge drawn between two users symbolizing the number of message sent from a user to another. The graph is 'aggregate' as it can be drawn and analysed for a whole year. Aggregate graphs give us facts and figures about the degree distribution of each node i.e the number of messages sent(out-degree) and received(in-degree) by a user, and they can also use algorithms such as InfoMaps to detect the community of experts on an educational channel. On the other hand, temporal graphs are produced on a per-day basis and have edges between users for every message being transmitted with the edge weight being equal to time at which the message was transmitted. This can be useful for analyzing the conversation and response time behaviors between two or more users on any IRC channel.
 
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_1_6_2013_simpledirectedgraph.png]]
+[[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/kubuntu-devel_1_6_2013_simpledirectedgraph.png]]
 
 3) Sliding Window Graphs
 
@@ -44,7 +44,7 @@ These graphs are produced after assigning users to different groups that are bas
 
 This graph can be used to track the patterns of the nickname changes of various different users on an IRC channel. It also records the nicknames of the same users active on different channels. These graphs are useful for gauging a particular user's interests and his degree of activeness on a particular channel. 
 
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/kubuntu-devel_1_2_2013_nickchanges.png]]
+[[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/kubuntu-devel_1_2_2013_nickchanges.png]]
 
 6) Statistical Distributions
 
