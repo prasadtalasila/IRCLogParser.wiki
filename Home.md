@@ -60,4 +60,7 @@ This graph can be used to track the patterns of the nickname changes of various 
 
 #What Goals Can IRCLogParser Accomplish?
 
-IRCLogParser aims to cover some of the most prevalent issues and topics in social networking. It can be used to track the community of experts on channels, form different types of graphs for making predictive models, track the nickname changes of users, and assign weights based on the activeness or response times for each user on a particular IRC channel. 
+IRCLogParser aims to cover some of the most prevalent issues and topics in social networking. It can be used to track the community of experts on channels, form different types of graphs for making predictive models, track the nickname changes of users, assign weights based on the activeness or response times for each user amongst various other activities.
+
+1. Evolution of a channel through Time lapse
+We use the dynamic graphs feature obtained from Gephi (https://gephi.org/). Gephi can read various different graph formats like CSV, Spreadsheet, GraphML, GDF, GML, Pajek etc. We input graph information using the Spreadsheet format into Gephi. The Spreadsheet must contain both node and edge characteristics which is written using a python program.For nodes the columns are ID, Label, Date start, Date end. For edges the columns are From, To, Date start, Date end. The start and end times are in datetime format and can be merged together to create the time interval for our time lapse. The nodes are fixed for a particular time interval, e.g a month and are organised in a circular layout. The edges appear when a message is sent in the IRC channel, parsed using the IRC log files. The edges that appear on a particular day stay till the end of the day. 
