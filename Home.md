@@ -69,3 +69,9 @@ We use the dynamic graphs feature obtained from Gephi (https://gephi.org/). Geph
                                                    Time lapse [29-March-2013 04:05:00] 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/screenshot_153544.png]]
                                                    Time lapse [04:06:00]
+
+
+
+The evolution techniques of the IRC social network can be depicted through the following diagram. Out of these techniques we have utilized the time lapse of the aggregate graph.
+
+[[https://github.com/prasadtalasila/IRCLogParser/blob/master/imageedit_2_4278966784.png]]
