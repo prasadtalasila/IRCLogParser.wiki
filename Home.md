@@ -46,16 +46,6 @@ This graph can be used to track the patterns of the nickname changes of various 
 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/kubuntu-devel_1_2_2013_nickchanges.png]]
 
-6) Statistical Distributions
-
-
-6.1 Edge refresh time - This refers to the average of the difference between response times in a conversation between two users.
-
-
-6.2 Conversation Refresh time - For a pair of users, this refers to the time when one conversation ends and another one begins.
-
-
-6.3 Conversation Length - The length of time for which two users communicate with each other.
 
 
 #What Goals Can IRCLogParser Accomplish?
@@ -95,4 +85,19 @@ Infomap optimizes the map equation, which exploits the information-theoretic dua
 
 
 Infomaps takes pajek format (http://www.mapequation.org/code.html#Pajek-format) files as input and outputs a .tree file (http://www.mapequation.org/code.html#Tree-format) for analysis. 
-The pajek files are produced using a python program which reads the IRC log files and uses python-igraph's write_pajek function to do the required.
+The pajek files are produced using a python program which reads the IRC log files and uses python-igraph's write_pajek function to do the required. The resulting hierarchy corresponds to the best hierarchical partition (shortest description length) of the attempts.
+
+4. Ego-ecntric network of users
+
+
+5. Statistical (Activity) graphs of users and channels
+
+The statistical information for users are their indegree and outdegree. This characteristic gives excellent information about the contribution of a user on a channel. For e.g a user with a constantly high indegree on a ubuntu doubt solving channel can be one with a good level of expertise who gets a lot of questions for newbies, on the other hand one with a high outdegree can be a user with a lot of doubts to be solved. The change in a users degree distribution over time can give us important information about his behaviour specifically his interest and channel contribution. Also, we can observe some users with initially a higher outdegree to later have a higher indegree over a year span which demonstrates the increase in proficiency of that user from a beginner to a expert.
+
+
+Statistics for the users is different from the ones involved for analyzing a channel behaviour. These include-
+1. Edge refresh time - This refers to the average of the difference between response times in one conversation length.
+
+2. Conversation Length - The length of time for which two users communicate with each other.
+
+3. Conversation Refresh time - For a pair of users, this refers to the time when one conversation ends and another one begins. Its also the difference between two consecutive conversation lengths.
