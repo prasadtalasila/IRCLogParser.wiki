@@ -76,7 +76,23 @@ The evolution techniques for analyzing the IRC social networks are depicted in t
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/imageedit_2_4278966784.png]]
 
 2. Interest of a user
+
+
 IRCLogParser has the ability to parse log files of various channels in a directory structure and map a user with the channels he was present on. This helps us in identifying the interest base of users and further predicting their availability on particular channels. It can also give us information about the probability of a user being on certain channels over other ones.
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/8_rafael_channels-of-nick-graph.png]]
 
 User named Rafael was on these 8 channels for the Month of January, 2013.
+
+
+3. Community Structure
+
+
+In the study of complex networks, a network is said to have community structure if the nodes of the network can be easily grouped into sets of nodes such that each set of nodes is densely connected internally. This implies that the network divides naturally into groups of nodes with dense connections internally and sparser connections between groups. The more general definition is based on the principle that pairs of nodes are more likely to be connected if they are both members of the same community(ies), and less likely to be connected if they do not share communities.
+
+We deduce the community structure for IRC channel communications using the Infomaps community detection algorithm. (http://www.mapequation.org/code.html)
+
+Infomap optimizes the map equation, which exploits the information-theoretic duality between the problem of compressing data, and the problem of detecting and extracting significant patterns or structures within those data. Specifically, the map equation is a flow-based method and operates on dynamics on the network. The hierarchical map equation measures the per-step average code length necessary to describe a random walker's movements on a network, given a hierarchical network partition.
+
+
+Infomaps takes pajek format (http://www.mapequation.org/code.html#Pajek-format) files as input and outputs a .tree file (http://www.mapequation.org/code.html#Tree-format) for analysis. 
+The pajek files are produced using a python program which reads the IRC log files and uses python-igraph's write_pajek function to do the required.
