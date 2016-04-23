@@ -96,8 +96,18 @@ The statistical information for users are their indegree and outdegree. This cha
 
 
 Statistics for the users is different from the ones involved for analyzing a channel behaviour. These include-
-1. Edge refresh time - This refers to the average of the difference between response times in one conversation length.
 
-2. Conversation Length - The length of time for which two users communicate with each other.
+1. Heat Map, mentioned above.
 
-3. Conversation Refresh time - For a pair of users, this refers to the time when one conversation ends and another one begins. Its also the difference between two consecutive conversation lengths.
+2. Edge refresh time - This refers to the average of the difference between response times in one conversation length.
+
+3. Conversation Length - The length of time for which two users communicate with each other.
+
+4. Conversation Refresh time - For a pair of users, this refers to the time when one conversation ends and another one begins. Its also the difference between two consecutive conversation lengths.
+
+
+
+6. Multidimensional Analysis of (1) to (5)
+
+
+We extend our aforementioned analysis to all the ubuntu channels for 2009-2014.
