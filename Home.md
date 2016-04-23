@@ -66,12 +66,10 @@ IRCLogParser aims to cover some of the most prevalent issues and topics in socia
 We use the dynamic graphs feature obtained from Gephi (https://gephi.org/). Gephi can read various different graph formats like CSV, Spreadsheet, GraphML, GDF, GML, Pajek etc. We input graph information using the Spreadsheet format into Gephi. The Spreadsheet must contain both node and edge characteristics which is written using a python program.For nodes the columns are ID, Label, Date start, Date end. For edges the columns are From, To, Date start, Date end. The start and end times are in datetime format and can be merged together to create the time interval for our time lapse. The nodes are fixed for a particular time interval, e.g a month and are organised in a circular layout. The edges appear when a message is sent in the IRC channel, parsed using the IRC log files. The edges that appear on a particular day stay till the end of the day.
 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/screenshot_153639.png]]
+![](https://github.com/prasadtalasila/IRCLogParser/blob/master/screenshot_153639.png | width=100)
                                                    Time lapse [29-March-2013 04:05:00] 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/screenshot_153544.png]]
-                                                   Time lapse [04:06:00]
+                                                   Time lapse [29-March-2013 04:06:00]
 
-
-
-The evolution techniques of the IRC social network can be depicted through the following diagram. Out of these techniques we have utilized the time lapse of the aggregate graph.
-
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/imageedit_2_4278966784.png]]
+2. Interest of a user
+IRCLogParser has the ability to parse log files of various channels in a directory structure and map a user with the channels he was present on. This helps us in identifying the interest base of users and further predicting their availability on particular channels. It can also give us information about the probability of a user being on certain channels over other ones.
