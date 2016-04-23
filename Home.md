@@ -66,4 +66,6 @@ IRCLogParser aims to cover some of the most prevalent issues and topics in socia
 We use the dynamic graphs feature obtained from Gephi (https://gephi.org/). Gephi can read various different graph formats like CSV, Spreadsheet, GraphML, GDF, GML, Pajek etc. We input graph information using the Spreadsheet format into Gephi. The Spreadsheet must contain both node and edge characteristics which is written using a python program.For nodes the columns are ID, Label, Date start, Date end. For edges the columns are From, To, Date start, Date end. The start and end times are in datetime format and can be merged together to create the time interval for our time lapse. The nodes are fixed for a particular time interval, e.g a month and are organised in a circular layout. The edges appear when a message is sent in the IRC channel, parsed using the IRC log files. The edges that appear on a particular day stay till the end of the day.
 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/screenshot_153639.png]]
+                                                   Figure 1
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/screenshot_153544.png]]
+                                                   Figure 2
