@@ -26,7 +26,7 @@ Heat Map of an IRC channel provides us with information about the total number o
 2 Jan 2013, #kubuntu-devel Heatmap
 
 
-![alt-text-1](https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/imageedit_4_4579944234.png "title-1" width="100) ![alt-text-2](https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/imageedit_2_6612163044.png "title-2" width="100)
+![alt-text-1](https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/imageedit_4_4579944234.png "title-1" width="100") ![alt-text-2](https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/imageedit_2_6612163044.png "title-2" width="100")
 
 
 2) Aggregate and Temporal Graphs
