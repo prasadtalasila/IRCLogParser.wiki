@@ -20,7 +20,11 @@ This section consists of different analysis procedures that are used by our IRCL
 
 Heat Map of an IRC channel provides us with information about the total number of messages that were transmitted in a certain amount of time i.e. 30 minutes in our case. Hence, for a day we obtain 48 bins of 30 minutes each with each bin consisting of a number equal to the total messages transmitted between any pair of users on the channel in that time frame (30 mins). Heat Maps are very useful as they assist us in making predictions about the probability of a query being answered or a reply being sent during a particular time period of a day.
 
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/heatmap.png]]
+<img src="https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/imageedit_4_4579944234.png" width="400">
+1 Jan 2013, #kubuntu-devel Heatmap
+<img src="https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/imageedit_2_6612163044.png" width="400">
+2 Jan 2013, #kubuntu-devel Heatmap
+
 
 2) Aggregate and Temporal Graphs
 
