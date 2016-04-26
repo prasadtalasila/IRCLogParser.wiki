@@ -30,7 +30,7 @@ Heat Map of an IRC channel provides us with information about the total number o
 
 These are simple-weighted directed graphs with IRC channel users drawn as nodes and a directed edge drawn between two users symbolizing the number of message sent from a user to another. The graph is 'aggregate' as it can be drawn and analysed for a whole year. Aggregate graphs give us facts and figures about the degree distribution of each node i.e the number of messages sent(out-degree) and received(in-degree) by a user, and they can also use algorithms such as InfoMaps to detect the community of experts on an educational channel. On the other hand, temporal graphs are produced on a per-day basis and have edges between users for every message being transmitted with the edge weight being equal to time at which the message was transmitted. This can be useful for analyzing the conversation and response time behaviors between two or more users on any IRC channel.
 
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/kubuntu-devel_1_6_2013_simpledirectedgraph.png]]
+[[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/Gephifullyear_image.png]]
 
 3) Sliding Window Graphs
 
