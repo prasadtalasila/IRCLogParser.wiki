@@ -103,11 +103,15 @@ Statistics for the users is different from the ones involved for analyzing a cha
 1. Heat Map, mentioned above.
 
 2. Edge refresh time - This refers to the average of the difference between response times in one conversation length.
+https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/graphforsir1.csv
+
 
 3. Conversation Length - The length of time for which two users communicate with each other.
+https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/conv_length.csv
+
 
 4. Conversation Refresh time - For a pair of users, this refers to the time when one conversation ends and another one begins. Its also the difference between two consecutive conversation lengths.
-
+https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/conv_diff.csv
 
 
 6. Multidimensional Analysis of (1) to (5)
