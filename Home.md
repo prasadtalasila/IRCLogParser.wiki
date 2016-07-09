@@ -68,7 +68,7 @@ We use the dynamic graphs feature obtained from Gephi (https://gephi.org/). Geph
 
 The evolution techniques for analyzing the IRC social networks are depicted in the figure below. Out of these, we utilize the time lapse for aggregate graph as mentioned above.
 
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/imageedit_2_4278966784.png]]
+[[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/imageedit_2_4278966784.png]]
 
 
 
@@ -77,7 +77,7 @@ The evolution techniques for analyzing the IRC social networks are depicted in t
 
 
 IRCLogParser has the ability to parse log files of various channels in a directory structure and map a user with the channels he was present on. This helps us in identifying the interest base of users and further predicting their availability on particular channels. It can also give us information about the probability of a user being on certain channels over other ones.
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/8_rafael_channels-of-nick-graph.png]]
+[[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/8_rafael_channels-of-nick-graph.png]]
 
 User named Rafael was on these 8 channels for the Month of January, 2013.
 
