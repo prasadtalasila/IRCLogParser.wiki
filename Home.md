@@ -70,6 +70,9 @@ The evolution techniques for analyzing the IRC social networks are depicted in t
 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/imageedit_2_4278966784.png]]
 
+
+
+
 2. Interest of a user
 
 
@@ -77,6 +80,9 @@ IRCLogParser has the ability to parse log files of various channels in a directo
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/8_rafael_channels-of-nick-graph.png]]
 
 User named Rafael was on these 8 channels for the Month of January, 2013.
+
+
+
 
 
 3. Community Structure
@@ -92,7 +98,13 @@ Infomap optimizes the map equation, which exploits the information-theoretic dua
 Infomaps takes pajek format (http://www.mapequation.org/code.html#Pajek-format) files as input and outputs a .tree file (http://www.mapequation.org/code.html#Tree-format) for analysis. 
 The pajek files are produced using a python program which reads the IRC log files and uses python-igraph's write_pajek function to do the required. The resulting hierarchy corresponds to the best hierarchical partition (shortest description length) of the attempts.
 
+
+
+
 4. Ego-centric network of users
+
+
+
 
 
 5. Statistical (Activity) graphs of users and channels
