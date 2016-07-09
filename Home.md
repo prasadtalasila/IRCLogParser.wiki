@@ -15,7 +15,7 @@ The objective of this project is to utilize social network analysis techniques t
 
 This section consists of different analysis procedures that are used by our IRCLogParser for examining the user interactions from different IRC channels.
 
-1) Heat Map
+#### HeatMap
 
 
 Heat Map of an IRC channel provides us with information about the total number of messages that were transmitted in a certain amount of time i.e. 30 minutes in our case. Hence, for a day we obtain 48 bins of 30 minutes each with each bin consisting of a number equal to the total messages transmitted between any pair of users on the channel in that time frame (30 mins). Heat Maps are very useful as they assist us in making predictions about the probability of a query being answered or a reply being sent during a particular time period of a day.
@@ -25,24 +25,24 @@ Heat Map of an IRC channel provides us with information about the total number o
 <img src="https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/imageedit_2_6612163044.png" width="400">
 2 Jan 2013, #kubuntu-devel Heatmap
 
-2) Aggregate and Temporal Graphs
+####Aggregate and Temporal Graphs
 
 
 These are simple-weighted directed graphs with IRC channel users drawn as nodes and a directed edge drawn between two users symbolizing the number of message sent from a user to another. The graph is 'aggregate' as it can be drawn and analysed for a whole year. Aggregate graphs give us facts and figures about the degree distribution of each node i.e the number of messages sent(out-degree) and received(in-degree) by a user, and they can also use algorithms such as InfoMaps to detect the community of experts on an educational channel. On the other hand, temporal graphs are produced on a per-day basis and have edges between users for every message being transmitted with the edge weight being equal to time at which the message was transmitted. This can be useful for analyzing the conversation and response time behaviors between two or more users on any IRC channel.
 
 [[https://github.com/prasadtalasila/IRCLogParser/blob/master/sample_img/Gephifullyear_image.png]]
 
-3) Sliding Window Graphs
+####Sliding Window Graphs
 
 
 These graphs are not fixed or bound by time frames and can be produced for any time period. We just need to specify that time period through the IRCLogParser interface. We can thus say that the union of all Sliding Window Graphs for a particular year can be termed as an Aggregate Graph. These graphs are very useful for performing per-day or per-hour analysis of the IRC chat logs.
 
-4) Communication Activity Graph
+####Communication Activity Graph
 
 
 These graphs are produced after assigning users to different groups that are basically just collections of users that interact the most among each other on a channel. If a group has users A, B and C in it, then every dot in front of A represents a message sent to either B or C. This provides a very robust and clear visualization of the IRC social network and tells us a lot about the strengths of relationship between different users on a channels.
 
-5) Nickname Change Graph
+####Nickname Change Graph
 
 
 This graph can be used to track the patterns of the nickname changes of various different users on an IRC channel. It also records the nicknames of the same users active on different channels. These graphs are useful for gauging a particular user's interests and his degree of activeness on a particular channel. 
@@ -73,7 +73,7 @@ The evolution techniques for analyzing the IRC social networks are depicted in t
 
 
 
-### Interest of a user
+#### Interest of a user
 
 
 IRCLogParser has the ability to parse log files of various channels in a directory structure and map a user with the channels he was present on. This helps us in identifying the interest base of users and further predicting their availability on particular channels. It can also give us information about the probability of a user being on certain channels over other ones.
@@ -85,7 +85,7 @@ User named Rafael was on these 8 channels for the Month of January, 2013.
 
 
 
-3. Community Structure
+#### Community Structure
 
 
 In the study of complex networks, a network is said to have community structure if the nodes of the network can be easily grouped into sets of nodes such that each set of nodes is densely connected internally. This implies that the network divides naturally into groups of nodes with dense connections internally and sparser connections between groups. The more general definition is based on the principle that pairs of nodes are more likely to be connected if they are both members of the same community(ies), and less likely to be connected if they do not share communities.
@@ -98,16 +98,10 @@ Infomap optimizes the map equation, which exploits the information-theoretic dua
 Infomaps takes pajek format (http://www.mapequation.org/code.html#Pajek-format) files as input and outputs a .tree file (http://www.mapequation.org/code.html#Tree-format) for analysis. 
 The pajek files are produced using a python program which reads the IRC log files and uses python-igraph's write_pajek function to do the required. The resulting hierarchy corresponds to the best hierarchical partition (shortest description length) of the attempts.
 
+#### Ego-centric network of users
 
 
-
-4. Ego-centric network of users
-
-
-
-
-
-5. Statistical (Activity) graphs of users and channels
+####Statistical (Activity) graphs of users and channels
 
 
 The statistical information for users are their indegree and outdegree. This characteristic gives excellent information about the contribution of a user on a channel. For e.g a user with a constantly high indegree on a ubuntu doubt solving channel can be one with a good level of expertise who gets a lot of questions for newbies, on the other hand one with a high outdegree can be a user with a lot of doubts to be solved. The change in a users degree distribution over time can give us important information about his behaviour specifically his interest and channel contribution. Also, we can observe some users with initially a higher outdegree to later have a higher indegree over a year span which demonstrates the increase in proficiency of that user from a beginner to a expert.
@@ -115,15 +109,15 @@ The statistical information for users are their indegree and outdegree. This cha
 
 Statistics for the users is different from the ones involved for analyzing a channel behaviour. These include-
 
-5.1. Heat Map, mentioned above.
+1. Heat Map, mentioned above.
 
-5.2. Response time(RT) - This refers to the response time of a message i.e. the best guess for the time at which one can expect a reply for his/her message.
+2. Response time(RT) - This refers to the response time of a message i.e. the best guess for the time at which one can expect a reply for his/her message.
 
-5.3. Conversation Length(CL) - The length of time for which two users communicate i.e. if a message is not replied to within RT, then it is considered as a part of another conversation.
+3. Conversation Length(CL) - The length of time for which two users communicate i.e. if a message is not replied to within RT, then it is considered as a part of another conversation.
 
-5.4. Conversation Refresh time(CRT) - For a pair of users, this refers to the time when one conversation ends and another one starts.
+4. Conversation Refresh time(CRT) - For a pair of users, this refers to the time when one conversation ends and another one starts.
 
-5.5. Multidimensional Analysis of (1) to (5)
+5. Multidimensional Analysis of (1) to (5)
 We extend our aforementioned analysis to all the ubuntu channels for 2009-2014.
 
 #Procedure for  Graph Generation
