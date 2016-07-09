@@ -56,6 +56,8 @@ This graph can be used to track the patterns of the nickname changes of various 
 IRCLogParser aims to cover some of the most prevalent issues and topics in social networking. It can be used to track the community of experts on channels, form different types of graphs for making predictive models, track the nickname changes of users, assign weights based on the activeness or response times for each user amongst various other activities.
 
 1. Evolution of a channel through Time lapse
+
+
 We use the dynamic graphs feature obtained from Gephi (https://gephi.org/). Gephi can read various different graph formats like CSV, Spreadsheet, GraphML, GDF, GML, Pajek etc. We input graph information using the Spreadsheet format into Gephi. The Spreadsheet must contain both node and edge characteristics which is written using a python program.For nodes the columns are ID, Label, Date start, Date end. For edges the columns are From, To, Date start, Date end. The start and end times are in datetime format and can be merged together to create the time interval for our time lapse. The nodes are fixed for a particular time interval, e.g a month and are organised in a circular layout. The edges appear when a message is sent in the IRC channel, parsed using the IRC log files. The edges that appear on a particular day stay till the end of the day.
 
 <img src="https://github.com/prasadtalasila/IRCLogParser/blob/master/screenshot_153639.png" width="400">
@@ -95,20 +97,21 @@ The pajek files are produced using a python program which reads the IRC log file
 
 5. Statistical (Activity) graphs of users and channels
 
+
 The statistical information for users are their indegree and outdegree. This characteristic gives excellent information about the contribution of a user on a channel. For e.g a user with a constantly high indegree on a ubuntu doubt solving channel can be one with a good level of expertise who gets a lot of questions for newbies, on the other hand one with a high outdegree can be a user with a lot of doubts to be solved. The change in a users degree distribution over time can give us important information about his behaviour specifically his interest and channel contribution. Also, we can observe some users with initially a higher outdegree to later have a higher indegree over a year span which demonstrates the increase in proficiency of that user from a beginner to a expert.
 
 
 Statistics for the users is different from the ones involved for analyzing a channel behaviour. These include-
 
-1. Heat Map, mentioned above.
+5.1. Heat Map, mentioned above.
 
-2. Response time(RT) - This refers to the response time of a message i.e. the best guess for the time at which one can expect a reply for his/her message.
+5.2. Response time(RT) - This refers to the response time of a message i.e. the best guess for the time at which one can expect a reply for his/her message.
 
-3. Conversation Length(CL) - The length of time for which two users communicate i.e. if a message is not replied to within RT, then it is considered as a part of another conversation.
+5.3. Conversation Length(CL) - The length of time for which two users communicate i.e. if a message is not replied to within RT, then it is considered as a part of another conversation.
 
-4. Conversation Refresh time(CRT) - For a pair of users, this refers to the time when one conversation ends and another one starts.
+5.4. Conversation Refresh time(CRT) - For a pair of users, this refers to the time when one conversation ends and another one starts.
 
-5. Multidimensional Analysis of (1) to (4)
+5.5. Multidimensional Analysis of (1) to (5)
 We extend our aforementioned analysis to all the ubuntu channels for 2009-2014.
 
 #Procedure for  Graph Generation
