@@ -109,22 +109,22 @@ The statistical information for users are their indegree and outdegree. This cha
 
 Statistics for the users is different from the ones involved for analyzing a channel behaviour. These include-
 
-1. Heat Map, mentioned above.
+1. **HeatMap**, mentioned above.
 
-2. Response time(RT) - This refers to the response time of a message i.e. the best guess for the time at which one can expect a reply for his/her message.
+2. **Response time(RT)** - This refers to the response time of a message i.e. the best guess for the time at which one can expect a reply for his/her message.
 
-3. Conversation Length(CL) - The length of time for which two users communicate i.e. if a message is not replied to within RT, then it is considered as a part of another conversation.
+3. **Conversation Length(CL)** - The length of time for which two users communicate i.e. if a message is not replied to within RT, then it is considered as a part of another conversation.
 
-4. Conversation Refresh time(CRT) - For a pair of users, this refers to the time when one conversation ends and another one starts.
+4. **Conversation Refresh time(CRT)** - For a pair of users, this refers to the time when one conversation ends and another one starts.
 
-5. Multidimensional Analysis of (1) to (5)
+5. **Multidimensional Analysis of (1) to (5)**
 We extend our aforementioned analysis to all the ubuntu channels for 2009-2014.
 
 #Procedure for  Graph Generation
 
 The heatmaps, conversation parameter plots and the node degree distribution graphs are all generated using Plotly.
 
-1. Plotly accepts csv files as input and generates plots after providing users with a wide range of graph properties to choose from. These include 
+1. Plotly accepts csv files as input and generates plots after providing users with a wide range of graph properties and traces to choose from. These include axes, legend, plot attributes such as width, font, color, size, range, lines, ticks, layouts etc.
 To obtain our plots we utilize the plotly web application hosted at - https://plot.ly/ssu/#
 This application comes with an easy-to-use GUI such that every graph feature can be implemented with a simple click of a button. For using the plotly API with different languages refer - https://plot.ly/api/
 To see the different types of plots that plotly can generate with python, refer to - https://plot.ly/python/
