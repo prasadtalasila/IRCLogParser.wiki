@@ -3,14 +3,13 @@ Without documentation, it is hard to maintain any project and the developers hav
 
 Specific to IRCLogParser, the documentation resides in `docs` directory. Before committing ensure to update the documentation by running the command `make html` to update the docs.
 
-Open Issues: [#27](https://github.com/prasadtalasila/IRCLogParser/issues/27)
-
-Closed Issues: [#25](https://github.com/prasadtalasila/IRCLogParser/issues/25)
+Related Issues: [#27](https://github.com/prasadtalasila/IRCLogParser/issues/27)
+Closed : [#25](https://github.com/prasadtalasila/IRCLogParser/issues/25)
 
 ##Testing
 Testing is an important phase in any project, especially ours whose codebase in continuously getting older and larger. Testing is actually an information gathering activity and helps reduce the risks of things going wrong. You could write perfect code but it has so many dependencies which are not necessarily in your control. People might use it differently to how you expected. The platforms it’s used on might be wrongly setup. You might have misunderstood the problem that your code needs to solve etc; the list goes on. Your code could be solving the wrong problem, a changed problem, new information has been thrown in the mix, incorrect assumptions were made.
 
-Specific to IRCLogParser since we will be analysing plethora of logs and we expect a particular trend in all our results we could even use testing to verify our results.
+Specific to IRCLogParser since we will be analysing plethora of logs and we expect a particular trend in all our results, hence the situation demands a way to verify our results.
 
 Other than that unit and end-to-end testing will help keep our code bug free.
 
@@ -24,5 +23,21 @@ In short, unit tests are as simple as possible, easy to debug, reliable (due to 
 
 End-to-end testing is a technique used to test whether the flow of an application right from start to finish is behaving as expected. The purpose of performing end-to-end testing is to identify system dependencies and to ensure that the data integrity is maintained between various system components and systems.
 
-Open Issues: [#28](https://github.com/prasadtalasila/IRCLogParser/issues/28)
+Related Issues: [#28](https://github.com/prasadtalasila/IRCLogParser/issues/28)
+
+##Modular Programming 
+Modular programming is the process of subdividing a computer program into separate sub-programs.
+A module is a separate software component. It can often be used in a variety of applications and functions with other components of the system. Similar functions are grouped in the same unit of programming code and separate functions are developed as separate units of code so that the code can be reused by other applications.
+
+Some Benchmarks for modularity:
+
+- How many times are you rewriting similar code for doing a particular task?
+- How much code do you have to refactor your code in case you change something somewhere in a part of your program?
+- Are the files smaller and easier to navigate through?
+- Are the application modules performing adequately and independently as and when required?
+- How less disastrous is your code? Does all hell break lose when you delete just one function or variable? Do you get 20-odd errors upon re-naming a class? (For Instance you can implement a stacking mechanism to keep trace of all the hops in your application)
+- How near is the code to natural language usage (i.e. modules and their subcomponents represent more real world objects without giving much concern to net source file size).
+
+Related Issues : [#29](https://github.com/prasadtalasila/IRCLogParser/issues/30)
+,[#30](https://github.com/prasadtalasila/IRCLogParser/issues/30)
  
