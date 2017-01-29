@@ -42,6 +42,7 @@ Related Issues : [#29](https://github.com/prasadtalasila/IRCLogParser/issues/30)
 ,[#30](https://github.com/prasadtalasila/IRCLogParser/issues/30)
 
 **Linters**
+
 A linter is a small program that checks code for stylistic or programming errors.
 I found the following links to be helpful:
 http://cheng.logdown.com/posts/2015/06/14/sublime3-install-python-linters
