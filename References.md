@@ -1,6 +1,7 @@
 [Sphynx](http://www.sphinx-doc.org/) - documentation tool    
 [readthedocs](https://readthedocs.org/) - for hosting sphynx generated documentation    
 
+[python awesome tools](https://awesome-python.com/)    
 ELK stack   
 [Logstash with irc plugin](https://www.elastic.co/guide/en/logstash/current/plugins-inputs-irc.html)   
 [Streams API](https://sfb876.de/streams/index.html)    
