@@ -1,4 +1,4 @@
-##Documentation
+## Documentation
 Without documentation, it is hard to maintain any project and the developers have to re-invent the wheel. Keeping in mind future contributors and developers who will be using IRCLogParser, our aim should be document every piece of code that we write.
 
 Specific to IRCLogParser, the documentation resides in `docs` directory. Before committing ensure to update the documentation by running the command `make html` to update the docs.
@@ -6,7 +6,7 @@ Specific to IRCLogParser, the documentation resides in `docs` directory. Before 
 Related Issues: [#27](https://github.com/prasadtalasila/IRCLogParser/issues/27)
 Closed : [#25](https://github.com/prasadtalasila/IRCLogParser/issues/25)
 
-##Testing
+## Testing
 Testing is an important phase in any project, especially ours whose codebase in continuously getting older and larger. Testing is actually an information gathering activity and helps reduce the risks of things going wrong. You could write perfect code but it has so many dependencies which are not necessarily in your control. People might use it differently to how you expected. The platforms it’s used on might be wrongly setup. You might have misunderstood the problem that your code needs to solve etc; the list goes on. Your code could be solving the wrong problem, a changed problem, new information has been thrown in the mix, incorrect assumptions were made.
 
 Specific to IRCLogParser since we will be analysing plethora of logs and we expect a particular trend in all our results, hence the situation demands a way to verify our results.
@@ -25,7 +25,7 @@ End-to-end testing is a technique used to test whether the flow of an applicatio
 
 Related Issues: [#28](https://github.com/prasadtalasila/IRCLogParser/issues/28)
 
-##Modular Programming 
+## Modular Programming 
 Modular programming is the process of subdividing a computer program into separate sub-programs.
 A module is a separate software component. It can often be used in a variety of applications and functions with other components of the system. Similar functions are grouped in the same unit of programming code and separate functions are developed as separate units of code so that the code can be reused by other applications.
 
