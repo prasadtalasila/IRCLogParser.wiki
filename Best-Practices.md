@@ -26,7 +26,8 @@ In short, unit tests are as simple as possible, easy to debug, reliable (due to 
 
 End-to-end testing is a technique used to test whether the flow of an application right from start to finish is behaving as expected. The purpose of performing end-to-end testing is to identify system dependencies and to ensure that the data integrity is maintained between various system components and systems.
 
-Related Issues: [#28](https://github.com/prasadtalasila/IRCLogParser/issues/28)
+Related Issues: [#28](https://github.com/prasadtalasila/IRCLogParser/issues/28)    
+See the advice of [Brian Kernighan on Testing](https://www.cs.princeton.edu/~bwk/testing.html)    
 
 ## Modular Programming 
 Modular programming is the process of subdividing a computer program into separate sub-programs.
