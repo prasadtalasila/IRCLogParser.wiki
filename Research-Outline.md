@@ -3,8 +3,8 @@
 This document summarises the objectives of IRCLogParser which will be completed from April 2017 - December 2017:
 1. Overlapping Communities
 2. Identification of hubs
-* Graph ( HITS )
-* Txt
+> 2a. Graph ( HITS )\
+> 2b. Text
 3. Graph Motifs
 4. MultiGraph Channel Analysis
 5. Undirected Messages -> identifying conversations
