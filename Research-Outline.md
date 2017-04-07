@@ -11,8 +11,14 @@ This document summarises the objectives of IRCLogParser which will be completed 
 6. Time Decaying Graphs
 7. Topic/Opinion Propagation  
 > Ref: Publication by Dr. Niloy Ganguly
+8. Incremental computation on newly added logs
+> 8a. Graph addition\
+> 8b. Predictions
 
 ### Code Development
 1. Profiling ( Memory and Time )
+> Results come automatically for builds on the **benchmark** branch
 2. Call Graphs
 > Can use doxygen here. Should be updates automatically via travis
+3. Benchmarking
+> Results come automatically for builds on the **benchmark** branch
