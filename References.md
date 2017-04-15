@@ -1,7 +1,8 @@
 [Sphynx](http://www.sphinx-doc.org/) - documentation tool    
 [readthedocs](https://readthedocs.org/) - for hosting sphynx generated documentation    
 
-[Text Processing in Python](http://gnosis.cx/TPiP/), David Mertz    
+[Text Processing in Python](http://gnosis.cx/TPiP/), David Lutz    
+[Functional Programming in Python](http://www.oreilly.com/programming/free/files/functional-programming-python.pdf), David Mertz    
 [python awesome tools](https://awesome-python.com/)    
 ELK stack   
 [Logstash with irc plugin](https://www.elastic.co/guide/en/logstash/current/plugins-inputs-irc.html)   
