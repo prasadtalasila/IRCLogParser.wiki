@@ -1,4 +1,4 @@
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/archive/sample_img/kubuntu-devel_4_10_2013_conversation.png]]
+[[https://raw.githubusercontent.com/wiki/prasadtalasila/IRCLogParser/sample_images/kubuntu-devel_4_10_2013_conversation.png]]
 
 
 
@@ -20,9 +20,9 @@ This section consists of different analysis procedures that are used by our IRCL
 
 Heat Map of an IRC channel provides us with information about the total number of messages that were transmitted in a certain amount of time i.e. 30 minutes in our case. Hence, for a day we obtain 48 bins of 30 minutes each with each bin consisting of a number equal to the total messages transmitted between any pair of users on the channel in that time frame (30 mins). Heat Maps are very useful as they assist us in making predictions about the probability of a query being answered or a reply being sent during a particular time period of a day.
 
-<img src="https://github.com/prasadtalasila/IRCLogParser/blob/master/archive/sample_img/imageedit_4_4579944234.png" width="400">
+<img src="https://raw.githubusercontent.com/wiki/prasadtalasila/IRCLogParser/sample_images/imageedit_4_4579944234.png" width="400">
 1 Jan 2013, #kubuntu-devel Heatmap
-<img src="https://github.com/prasadtalasila/IRCLogParser/blob/master/archive/sample_img/imageedit_2_6612163044.png" width="400">
+<img src="https://raw.githubusercontent.com/wiki/prasadtalasila/IRCLogParser/sample_images/imageedit_2_6612163044.png" width="400">
 2 Jan 2013, #kubuntu-devel Heatmap
 
 #### Aggregate and Temporal Graphs
@@ -30,7 +30,7 @@ Heat Map of an IRC channel provides us with information about the total number o
 
 These are simple-weighted directed graphs with IRC channel users drawn as nodes and a directed edge drawn between two users symbolizing the number of message sent from a user to another. The graph is 'aggregate' as it can be drawn and analysed for a whole year. Aggregate graphs give us facts and figures about the degree distribution of each node i.e the number of messages sent(out-degree) and received(in-degree) by a user, and they can also use algorithms such as InfoMaps to detect the community of experts on an educational channel. On the other hand, temporal graphs are produced on a per-day basis and have edges between users for every message being transmitted with the edge weight being equal to time at which the message was transmitted. This can be useful for analyzing the conversation and response time behaviors between two or more users on any IRC channel.
 
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/archive/sample_img/Gephifullyear_image.png]]
+[[https://raw.githubusercontent.com/wiki/prasadtalasila/IRCLogParser/sample_images/Gephifullyear_image.png]]
 
 #### Sliding Window Graphs
 
@@ -47,7 +47,7 @@ These graphs are produced after assigning users to different groups that are bas
 
 This graph can be used to track the patterns of the nickname changes of various different users on an IRC channel. It also records the nicknames of the same users active on different channels. These graphs are useful for gauging a particular user's interests and his degree of activeness on a particular channel. 
 
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/archive/sample_img/kubuntu-devel_1_2_2013_nickchanges.png]]
+[[https://raw.githubusercontent.com/wiki/prasadtalasila/IRCLogParser/sample_images/kubuntu-devel_1_2_2013_nickchanges.png]]
 
 
 
@@ -60,15 +60,15 @@ IRCLogParser aims to cover some of the most prevalent issues and topics in socia
 
 We use the dynamic graphs feature obtained from Gephi (https://gephi.org/). Gephi can read various different graph formats like CSV, Spreadsheet, GraphML, GDF, GML, Pajek etc. We input graph information using the Spreadsheet format into Gephi. The Spreadsheet must contain both node and edge characteristics which is written using a python program.For nodes the columns are ID, Label, Date start, Date end. For edges the columns are From, To, Date start, Date end. The start and end times are in datetime format and can be merged together to create the time interval for our time lapse. The nodes are fixed for a particular time interval, e.g a month and are organised in a circular layout. The edges appear when a message is sent in the IRC channel, parsed using the IRC log files. The edges that appear on a particular day stay till the end of the day.
 
-<img src="https://github.com/prasadtalasila/IRCLogParser/blob/master/archive/sample_img/Timelapse1.png" width="400">
+<img src="https://raw.githubusercontent.com/wiki/prasadtalasila/IRCLogParser/sample_images/Timelapse1.png" width="400">
                                                    Time lapse [29-March-2013 04:05:00] 
-<img src="https://github.com/prasadtalasila/IRCLogParser/blob/master/archive/sample_img/Timelapse2.png" width="400">
+<img src="https://raw.githubusercontent.com/wiki/prasadtalasila/IRCLogParser/sample_images/Timelapse2.png" width="400">
                                                    Time lapse [29-March-2013 04:06:00]
 
 
 The evolution techniques for analyzing the IRC social networks are depicted in the figure below. Out of these, we utilize the time lapse for aggregate graph as mentioned above.
 
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/archive/sample_img/imageedit_2_4278966784.png]]
+[[https://raw.githubusercontent.com/wiki/prasadtalasila/IRCLogParser/sample_images/imageedit_2_4278966784.png]]
 
 
 
@@ -77,7 +77,7 @@ The evolution techniques for analyzing the IRC social networks are depicted in t
 
 
 IRCLogParser has the ability to parse log files of various channels in a directory structure and map a user with the channels he was present on. This helps us in identifying the interest base of users and further predicting their availability on particular channels. It can also give us information about the probability of a user being on certain channels over other ones.
-[[https://github.com/prasadtalasila/IRCLogParser/blob/master/archive/sample_img/8_rafael_channels-of-nick-graph.png]]
+[[https://raw.githubusercontent.com/wiki/prasadtalasila/IRCLogParser/sample_images/8_rafael_channels-of-nick-graph.png]]
 
 User named Rafael was on these 8 channels for the Month of January, 2013.
 
