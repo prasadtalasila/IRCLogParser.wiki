@@ -1,3 +1,7 @@
+### IRC Logs ###
+[botbot](https://botbot.me/), [krijnhoetmer](https://krijnhoetmer.nl/irc-logs/), [glob](http://logs.glob.uno/)
+
+
 [Sphynx](http://www.sphinx-doc.org/) - documentation tool    
 [readthedocs](https://readthedocs.org/) - for hosting sphynx generated documentation    
 
