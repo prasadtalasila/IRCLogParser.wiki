@@ -1,5 +1,5 @@
 ### IRC Logs ###
-[botbot](https://botbot.me/), [krijnhoetmer](https://krijnhoetmer.nl/irc-logs/), [glob](http://logs.glob.uno/)
+[botbot](https://botbot.me/), [krijnhoetmer](https://krijnhoetmer.nl/irc-logs/), [glob](http://logs.glob.uno/), [ubuntu logs](https://irclogs.ubuntu.com/), [IRC logger](http://irclogger.com/), [openstack logs](http://eavesdrop.openstack.org/irclogs/) - both meeting and channel logs, [echelog](https://echelog.com/)    
 
 
 [Sphynx](http://www.sphinx-doc.org/) - documentation tool    
