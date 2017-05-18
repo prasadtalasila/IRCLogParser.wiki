@@ -7,7 +7,10 @@ This document summarises the objectives of IRCLogParser which will be completed 
 > 2b. Text ( See keywords and overlap )\
 > 2c. Expertise identification using N-gram text mining analysis
 3. Graph Motifs
-4. MultiGraph Channel Analysis
+4. MultiChannel Network Analysis
+> 4a. Birth, growth and evolution of multiple channels with common users. A channel gives birth to another channel if a user of a channel starts a new channel.\
+> 4b. Multidimensional network analysis of all channels\
+> 4c. Merged network analysis of all channels
 5. Undirected Messages -> identifying conversations
 6. Time Decaying Graphs
 7. Topic/Opinion Propagation  
