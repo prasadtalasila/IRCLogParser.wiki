@@ -10,7 +10,8 @@ This document summarises the objectives of IRCLogParser which will be completed 
 4. MultiChannel Network Analysis
 > 4a. Birth, growth and evolution of multiple channels with common users. A channel gives birth to another channel if a user of a channel starts a new channel.\
 > 4b. Multidimensional network analysis of all channels\
-> 4c. Merged network analysis of all channels
+> 4c. Merged network analysis of all channels\
+> 4d. Analysis and visualization using muxViz - [github](https://github.com/manlius/muxViz) and [website](http://muxviz.net/); 
 5. Identifying conversations
 > 5a. Include undirected Messages\
 > 5b. Identify multiparty conversations
