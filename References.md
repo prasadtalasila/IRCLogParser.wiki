@@ -2,6 +2,8 @@
 [lisp logs](http://ccl.clozure.com/irc-logs/lisp/), [ScummVM logs](http://www.enderboi.com/index.php),
  [selenium HQ](https://github.com/SeleniumHQ/irc-logs), [grebs](https://irclogs.thegrebs.com/debian/) - largest archive, [infobot](http://infobot.rikers.org/), [botbot](https://botbot.me/), [krijnhoetmer](https://krijnhoetmer.nl/irc-logs/), [ircquark](https://irclog.whitequark.org/), [glob](http://logs.glob.uno/), [ubuntu logs](https://irclogs.ubuntu.com/), [IRC logger](http://irclogger.com/), [openstack logs](http://eavesdrop.openstack.org/irclogs/) - both meeting and channel logs, [echelog](https://echelog.com/), [metabrainz](https://chatlogs.metabrainz.org/), [dig@MIT](http://dig.csail.mit.edu/irc/dig/), [debian - meetbot](http://meetbot.debian.net/),      
 
+multinets - JS library for rendering multilayer networks in browser [github](https://github.com/matijapiskorec/multinets) [website](http://matijapiskorec.github.io/multinets/)    
+[multinetx](https://github.com/nkoub/multinetx) - python package for manipulation and visualization of multilayer networks    
 
 [Sphynx](http://www.sphinx-doc.org/) - documentation tool    
 [readthedocs](https://readthedocs.org/) - for hosting sphynx generated documentation    
