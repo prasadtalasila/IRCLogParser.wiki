@@ -23,6 +23,13 @@ This document summarises the objectives of IRCLogParser which will be completed 
 > 8b. Predictions on conversations, response times, potential experts.\
 > 8c. Customize results based on User interest query 
 9. Melding of [Gource visualization](http://gource.io/) / [Logstalgia](http://logstalgia.io/) with time varying analysis
+10. Proper conversation threads built from message logs    
+    We are doing two approximations in the work.
+
+    1. ignore undirected messages
+    2. All directed message exchanges are bilateral communications
+
+    If we relax these assumptions, and have a clean bilateral / multi-party conversations built from logs, the results would be drastically different.
 
 
 ### Code Development
