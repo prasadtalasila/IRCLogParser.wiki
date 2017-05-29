@@ -18,4 +18,5 @@ ELK stack
 [Streams API](https://sfb876.de/streams/index.html)    
 [Weka](http://www.cs.waikato.ac.nz/ml/weka/)    
 [ELKI data mining framework](http://elki.dbs.ifi.lmu.de/)    
-    
+
+Visualization - [catalogue](http://www.datavizcatalogue.com/index.html), [Mike Bostock](http://mbostock.github.io), [Jeff Heer](http://homes.cs.washington.edu/~jheer/)    
