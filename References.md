@@ -20,3 +20,5 @@ ELK stack
 [ELKI data mining framework](http://elki.dbs.ifi.lmu.de/)    
 
 Visualization - [catalogue](http://www.datavizcatalogue.com/index.html), [Mike Bostock](http://mbostock.github.io), [Jeff Heer](http://homes.cs.washington.edu/~jheer/)    
+
+Visualization libraries - d3.js, processing.js, p5.js, processing programming language
