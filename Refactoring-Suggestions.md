@@ -1,0 +1,1 @@
+1. Use better data structures (may be radix tree) for nicknames, keywords, chat logs.
