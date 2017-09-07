@@ -1,30 +1,31 @@
 ### Research
 
 This document summarises the objectives of IRCLogParser which will be completed from April 2017 - December 2017:
-1. Overlapping Communities
-2. Identification of hubs and experts
-> 2a. Graph ( HITS )\
-> 2b. Text ( See keywords and overlap )\
-> 2c. Expertise identification using N-gram text mining analysis
-3. Graph Motifs
-4. MultiChannel Network Analysis
-> 4a. Birth, growth and evolution of multiple channels with common users. A channel gives birth to another channel if a user of a channel starts a new channel.\
-> 4b. Multidimensional network analysis of all channels\
-> 4c. Merged network analysis of all channels\
-> 4d. Analysis and visualization using muxViz - [github](https://github.com/manlius/muxViz) and [website](http://muxviz.net/); \
-> 4e. Clustering of evolving networks, see [survey](http://arxiv.org/abs/1401.3516)
-5. Identifying conversations
-> 5a. Include undirected Messages\
-> 5b. Identify multiparty conversations
-6. Time Decaying Graphs
-7. Topic/Opinion Propagation  
+1. Survey on usefulness of existing research results to OCC participants
+2. Overlapping Communities
+3. Identification of hubs and experts
+> 3a. Graph ( HITS )\
+> 3b. Text ( See keywords and overlap )\
+> 3c. Expertise identification using N-gram text mining analysis
+4. Graph Motifs
+5. MultiChannel Network Analysis
+> 5a. Birth, growth and evolution of multiple channels with common users. A channel gives birth to another channel if a user of a channel starts a new channel.\
+> 5b. Multidimensional network analysis of all channels\
+> 5c. Merged network analysis of all channels\
+> 5d. Analysis and visualization using muxViz - [github](https://github.com/manlius/muxViz) and [website](http://muxviz.net/); \
+> 5e. Clustering of evolving networks, see [survey](http://arxiv.org/abs/1401.3516)
+6. Identifying conversations
+> 6a. Include undirected Messages\
+> 6b. Identify multiparty conversations
+7. Time Decaying Graphs
+8. Topic/Opinion Propagation  
 > Ref: Publication by Dr. Niloy Ganguly
-8. Stream processing - Incremental computation on newly added logs
-> 8a. Graph addition\
-> 8b. Predictions on conversations, response times, potential experts.\
-> 8c. Customize results based on User interest query 
-9. Melding of [Gource visualization](http://gource.io/) / [Logstalgia](http://logstalgia.io/) with time varying analysis
-10. Proper conversation threads built from message logs    
+9. Stream processing - Incremental computation on newly added logs
+> 9a. Graph addition\
+> 9b. Predictions on conversations, response times, potential experts.\
+> 9c. Customize results based on User interest query 
+10. Melding of [Gource visualization](http://gource.io/) / [Logstalgia](http://logstalgia.io/) with time varying analysis
+11. Proper conversation threads built from message logs    
     We are doing two approximations in the work.
 
     1. ignore undirected messages
