@@ -1,3 +1,13 @@
+## Updated Codebase ##
+The code base shall have the most updated contributions from all the participating members. A stale code base requires too much of offline co-ordination work for the project progress. Hence, a strong endeavor shall be made by all the participating contributors to update the _development_ branch.
+
+## Build Cycle ##
+Small integration and build times encourage developers to perform the build and integration steps more often. Aggressive caching, dependency installation and parallelization of tests must be used to reduce the integration and build times to less than two minutes. 
+
+## Software Design ##
+Design is a deliberate software development practice used to achieve the following goals.
+
+
 ## Releases ##
 It is important to have a stable release package and predictable release cycle. Users benefit from simple option for downloading the software and relevant documentation. At any rate, users do not have to experience the broken software / out-of-date documentation that usually happens in a continuous software development environment. The software shall always have a stable release and the corresponding documentation available.
 
