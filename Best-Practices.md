@@ -4,22 +4,7 @@ The code base shall have the most updated contributions from all the participati
 ## Build Cycle ##
 Small integration and build times encourage developers to perform the build and integration steps more often. Aggressive caching, dependency installation and parallelization of tests must be used to reduce the integration and build times to less than two minutes. 
 
-## Software Design ##
-Design is a deliberate software development practice used to achieve the following goals.
-
-
-## Releases ##
-It is important to have a stable release package and predictable release cycle. Users benefit from simple option for downloading the software and relevant documentation. At any rate, users do not have to experience the broken software / out-of-date documentation that usually happens in a continuous software development environment. The software shall always have a stable release and the corresponding documentation available.
-
-## Documentation
-Without documentation, it is hard to maintain any project and the developers have to re-invent the wheel. Keeping in mind future contributors and developers who will be using IRCLogParser, our aim should be document every piece of code that we write.
-
-Specific to IRCLogParser, the documentation resides in `docs` directory. Before committing ensure to update the documentation by running the command `make html` to update the docs. The continuous integration script must ensure that each commit to the repository requires a successful creation of the documentation. All the project documentation resides in a separate branch named `gh-pages`.
-
-Related Issues: [#27](https://github.com/prasadtalasila/IRCLogParser/issues/27)
-Closed : [#25](https://github.com/prasadtalasila/IRCLogParser/issues/25)
-
-## Testing
+## Testing ##
 Testing is an important phase in any project, especially ours whose code base in continuously getting older and larger. Testing is actually an information gathering activity and helps reduce the risks of things going wrong. You could write perfect code but it has so many dependencies which are not necessarily in your control. People might use it differently to how you expected. The platforms it’s used on might be wrongly setup. You might have misunderstood the problem that your code needs to solve etc; the list goes on. Your code could be solving the wrong problem, a changed problem, new information has been thrown in the mix, incorrect assumptions were made.
 
 Specific to IRCLogParser since we will be analysing plethora of logs and we expect a particular trend in all our results, hence the situation demands a way to verify our results.
@@ -54,6 +39,18 @@ Some Benchmarks for modularity:
 
 Related Issues : [#29](https://github.com/prasadtalasila/IRCLogParser/issues/30)
 ,[#30](https://github.com/prasadtalasila/IRCLogParser/issues/30)
+
+
+## Releases ##
+It is important to have a stable release package and predictable release cycle. Users benefit from simple option for downloading the software and relevant documentation. At any rate, users do not have to experience the broken software / out-of-date documentation that usually happens in a continuous software development environment. The software shall always have a stable release and the corresponding documentation available.
+
+## Documentation
+Without documentation, it is hard to maintain any project and the developers have to re-invent the wheel. Keeping in mind future contributors and developers who will be using IRCLogParser, our aim should be document every piece of code that we write.
+
+Specific to IRCLogParser, the documentation resides in `docs` directory. Before committing ensure to update the documentation by running the command `make html` to update the docs. The continuous integration script must ensure that each commit to the repository requires a successful creation of the documentation. All the project documentation resides in a separate branch named `gh-pages`.
+
+Related Issues: [#27](https://github.com/prasadtalasila/IRCLogParser/issues/27)
+Closed : [#25](https://github.com/prasadtalasila/IRCLogParser/issues/25)
 
 **Linters**
 
