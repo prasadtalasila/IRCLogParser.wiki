@@ -21,4 +21,6 @@ ELK stack
 
 Visualization - [catalogue](http://www.datavizcatalogue.com/index.html), [Mike Bostock](http://mbostock.github.io), [Jeff Heer](http://homes.cs.washington.edu/~jheer/)    
 
-Visualization libraries - d3.js, processing.js, p5.js, processing programming language, [survey](https://www.fastcompany.com/3029760/the-five-best-libraries-for-building-data-vizualizations), [processing vs d3](http://bedford.io/blog/performance-comparison/)
+Visualization libraries - d3.js, processing.js, p5.js, processing programming language, [survey](https://www.fastcompany.com/3029760/the-five-best-libraries-for-building-data-vizualizations), [processing vs d3](http://bedford.io/blog/performance-comparison/)    
+[dash](https://plot.ly/products/dash/) - building beautiful web interfaces around plot.ly on Python    
+Spreadsheets libraries - [handsontable](https://handsontable.com/) works in browsers, [sheetjs](https://github.com/sheetjs/js-xlsx) works in nodejs and browser    
