@@ -5,6 +5,8 @@
 multinets - JS library for rendering multilayer networks in browser [github](https://github.com/matijapiskorec/multinets) [website](http://matijapiskorec.github.io/multinets/)    
 multinet.js - JS library for multilayer networks from ETH, Zurich [github](https://github.com/sg-dev/multinet.js), [website](https://multinets.io/)    
 [multinetx](https://github.com/nkoub/multinetx) - python package for manipulation and visualization of multilayer networks    
+pyunicorn - Unified Complex Network and Recurrence Analysis Toolbox [github](https://github.com/pik-copan/pyunicorn) [www](http://www.pik-potsdam.de/~donges/pyunicorn/) [related software](https://www.pik-potsdam.de/members/donges/software-2)    
+
 
 
 [Sphynx](http://www.sphinx-doc.org/) - documentation tool    
