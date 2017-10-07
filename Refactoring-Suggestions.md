@@ -23,7 +23,7 @@ In the following table graph is a short notation for message exchange graph.
 |:--------:|:----------:|:----------:|:----------:|:----------:|
 | 3 days (1 to 3 Jan, 2013) | 66 users, 494 messages | 10 sec |  0.8 sec |  9 sec |
 | 13 days (1 to 13 Jan, 2013) | 195 users, 2833 messages | 114 sec |  243 sec |  133 sec |
-| 31 days (1 to 31 Jan, 2013) |  users,  messages |  sec |   sec |   sec |
+| 31 days (1 to 31 Jan, 2013) |  users,  messages | 215 sec | > 1 hr | 600 sec |
 
 generate graph is done using `network.message_number_graph()` function.    
 save graph using dot command is done using `saver.draw_nx_graph()` function.    
