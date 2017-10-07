@@ -13,7 +13,7 @@ The [code base](https://github.com/kaushik-rohit/IRCLogParser/tree/slack) has be
 | 31 days (1 to 31 Jan, 2013) |  sec | MB | MB |
 
 
-__Lesson__: solve [issue-175](https://github.com/prasadtalasila/IRCLogParser/issues/175) and simplify both conv_len_conv_refr_time() and response_time() functions.
+__Lesson__: solve [issue-175](https://github.com/prasadtalasila/IRCLogParser/issues/175) and simplify both `channel.conv_len_conv_refr_time()` and `channel.response_time()` functions.
 
 
 **Major Problem Areas**    
@@ -25,4 +25,6 @@ In the following table graph is a short notation for message exchange graph.
 | 13 days (1 to 13 Jan, 2013) | 195 users, 2833 messages | 114 sec |  243 sec |  133 sec |
 | 31 days (1 to 31 Jan, 2013) |  users,  messages |  sec |   sec |   sec |
 
+generate graph is done using `network.message_number_graph()` function.    
+save graph using dot command is done using `saver.draw_nx_graph()` function.    
 
