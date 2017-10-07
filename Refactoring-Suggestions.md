@@ -21,8 +21,8 @@ In the following table graph is a short notation for message exchange graph.
 
 | Date Range | graph stats | generate graph  | save graph using dot | conversation characteristics |
 |:--------:|:----------:|:----------:|:----------:|:----------:|
-| 3 days (1 to 3 Jan, 2013) | 66 users, 494 messages | 133 sec | 640MB | 150MB |
-| 13 days (1 to 13 Jan, 2013) | 195 users, 2833 messages | 133 sec | 730MB | 240MB |
-| 31 days (1 to 31 Jan, 2013) |  users,  messages |  sec | MB | MB |
+| 3 days (1 to 3 Jan, 2013) | 66 users, 494 messages | 10 sec |  0.8 sec |  9 sec |
+| 13 days (1 to 13 Jan, 2013) | 195 users, 2833 messages | 114 sec |  243 sec |  133 sec |
+| 31 days (1 to 31 Jan, 2013) |  users,  messages |  sec |   sec |   sec |
 
 
