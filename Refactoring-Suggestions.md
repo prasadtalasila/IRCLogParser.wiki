@@ -1,6 +1,7 @@
 1. Use better data structures (may be radix tree) for nicknames, keywords, chat logs.
 1. Functional programming concepts of Python can be used to simplify the lot of inner functions. See [overview](https://docs.python.org/2/howto/functional.html), tutorials -  [1](https://www.protechtraining.com/bookshelf/python_fundamentals_tutorial/functional_programming?ncr=1), [2](https://realpython.com/blog/python/inner-functions-what-are-they-good-for/)
-1. Use concurrency to reduce the analysis time. We can use python multiprocessing module for introducing concurrency into the project.
+1. Use concurrency to reduce the analysis time. We can use python multiprocessing module for introducing concurrency into the project. 
+1. Use pajek software for hierarchical community detection and visualization of large scale networks.    
 
 
 ### Performance Bottlenecks ###
@@ -43,7 +44,7 @@ The performance of vis.plot_infomap_igraph() function.
 | 13 days (1 to 13 Jan, 2013) | 0 | 195 users, 2833 messages | 1 sec |
 | 13 days (1 to 13 Jan, 2013) | 10 | 30 users, 1059 messages | 0.12 sec |
 | 13 days (1 to 13 Jan, 2013) | 20 | 9 users, 464 messages | 0.07 sec |
-| 31 days (1 to 31 Jan, 2013) | 0 |  337 users, 6999 messages | does not finish in 10 minutes |
+| 31 days (1 to 31 Jan, 2013) | 0 |  337 users, 6999 messages | does not finish in 50 minutes |
 | 31 days (1 to 31 Jan, 2013) | 10 | 61 users, 3145 messages | 0.24 sec |
 | 31 days (1 to 31 Jan, 2013) | 20 | 27 users, 1915 messages | 0.11 sec |
 
