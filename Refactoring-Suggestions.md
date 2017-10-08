@@ -30,3 +30,12 @@ In the following table graph is a short notation for message exchange graph.
 generate graph is done using `network.message_number_graph()` function.    
 save graph using dot command is done using `saver.draw_nx_graph()` function.    
 Both these functions involve drawing large graphs; that's why they are slower.
+
+The performance of vis.plot_infomap_igraph() function.
+
+| Date Range | graph size | execution time  |
+|:----------:|:----------:|:----------:|
+| 3 days (1 to 3 Jan, 2013) |  users,  messages |  sec |
+| 13 days (1 to 3 Jan, 2013) |  users,  messages |  sec |
+| 31 days (1 to 31 Jan, 2013) |  users,  messages | does not end even after 3 hrs |
+
