@@ -31,7 +31,9 @@ generate graph is done using `network.message_number_graph()` function.
 save graph using dot command is done using `saver.draw_nx_graph()` function.    
 Both these functions involve drawing large graphs; that's why they are slower.
 
+
 The performance of vis.plot_infomap_igraph() function.
+(memory consumption remains stable at 640MB of virtual memory for all cases)    
 
 | Date Range | edge weight cutoff | graph size | execution time  |
 |:----------:|:----------:|:----------:|:----------:|
@@ -41,7 +43,7 @@ The performance of vis.plot_infomap_igraph() function.
 | 13 days (1 to 13 Jan, 2013) | 0 | 195 users, 2833 messages | 1 sec |
 | 13 days (1 to 13 Jan, 2013) | 10 | 30 users, 1059 messages | 0.12 sec |
 | 13 days (1 to 13 Jan, 2013) | 20 | 9 users, 464 messages | 0.07 sec |
-| 31 days (1 to 31 Jan, 2013) | 0 |  users,  messages |  sec |
-| 31 days (1 to 31 Jan, 2013) | 10 |  users,  messages |  sec |
-| 31 days (1 to 31 Jan, 2013) | 20 |  users,  messages |  sec |
+| 31 days (1 to 31 Jan, 2013) | 0 |  337 users, 6999 messages | does not finish in 10 minutes |
+| 31 days (1 to 31 Jan, 2013) | 10 | 61 users, 3145 messages | 0.24 sec |
+| 31 days (1 to 31 Jan, 2013) | 20 | 27 users, 1915 messages | 0.11 sec |
 
