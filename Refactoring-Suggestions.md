@@ -33,9 +33,15 @@ Both these functions involve drawing large graphs; that's why they are slower.
 
 The performance of vis.plot_infomap_igraph() function.
 
-| Date Range | graph size | execution time  |
-|:----------:|:----------:|:----------:|
-| 3 days (1 to 3 Jan, 2013) |  users,  messages |  sec |
-| 13 days (1 to 3 Jan, 2013) |  users,  messages |  sec |
-| 31 days (1 to 31 Jan, 2013) |  users,  messages | does not end even after 3 hrs |
+| Date Range | edge weight cutoff | graph size | execution time  |
+|:----------:|:----------:|:----------:|:----------:|
+| 5 days (1 to 5 Jan, 2013) | 0 | 95 users, 960 messages | 0.4 sec |
+| 5 days (1 to 5 Jan, 2013) | 10 | 18 users, 245 messages | 0.1 sec |
+| 5 days (1 to 5 Jan, 2013) | 20 | 2 users, 20 messages | 0.05 sec |
+| 13 days (1 to 13 Jan, 2013) | 0 | 195 users, 2833 messages | 1 sec |
+| 13 days (1 to 13 Jan, 2013) | 10 | 30 users, 1059 messages | 0.12 sec |
+| 13 days (1 to 13 Jan, 2013) | 20 | 9 users, 464 messages | 0.07 sec |
+| 31 days (1 to 31 Jan, 2013) | 0 |  users,  messages |  sec |
+| 31 days (1 to 31 Jan, 2013) | 10 |  users,  messages |  sec |
+| 31 days (1 to 31 Jan, 2013) | 20 |  users,  messages |  sec |
 
