@@ -14,7 +14,7 @@ The [code base](https://github.com/prasadtalasila/IRCLogParser/tree/dev) has bee
 | 3 days (1 to 3 Jan, 2013) | 9 sec | 640MB | 150MB |
 | 13 days (1 to 13 Jan, 2013) | 133 sec | 730MB | 240MB |
 | 31 days (1 to 31 Jan, 2013) | 600 sec | 640MB | 180MB |
-| 186 days (1-Jan to 30-Jun, 2013) | does not finish | 640MB | 180MB |
+| 186 days (1-Jan to 30-Jun, 2013) | does not finish in 4 hrs | 640MB | 180MB |
 
 
 __Lesson__: solve [issue-175](https://github.com/prasadtalasila/IRCLogParser/issues/175) and simplify both `channel.conv_len_conv_refr_time()` and `channel.response_time()` functions.
@@ -28,7 +28,7 @@ In the following table graph is a short notation for message exchange graph.
 | 3 days (1 to 3 Jan, 2013) | 66 users, 494 messages | 10 sec |  0.8 sec |  9 sec |
 | 13 days (1 to 13 Jan, 2013) | 195 users, 2833 messages | 114 sec |  243 sec |  133 sec |
 | 31 days (1 to 31 Jan, 2013) | 337 users, 6999 messages | 215 sec | > 1 hr | 600 sec |
-| 186 days (1-Jan to 30-Jun, 2013) |  |  |  | does not finish |
+| 186 days (1-Jan to 30-Jun, 2013) |  |  |  | does not finish in 4 hrs |
 
 generate graph is done using `network.message_number_graph()` function.    
 save graph using dot command is done using `saver.draw_nx_graph()` function.    
