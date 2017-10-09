@@ -30,8 +30,8 @@ This document summarises the objectives of IRCLogParser which will be completed 
 
     1. ignore undirected messages
     2. All directed message exchanges are bilateral communications
+12. Use the signal processing concepts like convolution, auto-correlation, cross-correlation to identify time period of recurring phenomenon in communities.
 
-    If we relax these assumptions, and have a clean bilateral / multi-party conversations built from logs, the results would be drastically different.
 
 
 ### Code Development
