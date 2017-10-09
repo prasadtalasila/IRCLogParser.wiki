@@ -28,7 +28,7 @@ In the following table graph is a short notation for message exchange graph.
 | 3 days (1 to 3 Jan, 2013) | 66 users, 494 messages | 10 sec |  0.8 sec |  9 sec |
 | 13 days (1 to 13 Jan, 2013) | 195 users, 2833 messages | 114 sec |  243 sec |  133 sec |
 | 31 days (1 to 31 Jan, 2013) | 337 users, 6999 messages | 215 sec | > 1 hr | 600 sec |
-| 186 days (1-Jan to 30-Jun, 2013) |  |  |  | does not finish in 4 hrs |
+| 186 days (1-Jan to 30-Jun, 2013) | 768 users, 26812 messages | 870 sec | not tried | does not finish in 4 hrs |
 
 generate graph is done using `network.message_number_graph()` function.    
 save graph using dot command is done using `saver.draw_nx_graph()` function.    
@@ -49,4 +49,13 @@ The performance of vis.plot_infomap_igraph() function.
 | 31 days (1 to 31 Jan, 2013) | 0 |  337 users, 6999 messages | does not finish in 50 minutes |
 | 31 days (1 to 31 Jan, 2013) | 10 | 61 users, 3145 messages | 0.24 sec |
 | 31 days (1 to 31 Jan, 2013) | 20 | 27 users, 1915 messages | 0.11 sec |
+
+The performance of network.identify_hubs_and_experts() function.
+(memory consumption remains stable at 840MB of virtual memory for all cases)    
+This function internally makes a call to network.message_number_graph() function.    
+
+| Date Range | edge weight cutoff | graph size | execution time  | generate graph |
+|:----------:|:----------:|:----------:|:----------:|:----------:|
+| 31 days (1 to 31 Jan, 2013) | 10 |  | 480 sec | 213 sec |
+| 186 days (1-Jan to 30-Jun, 2013) | 10 |  | 2428 sec | 870 sec |
 
