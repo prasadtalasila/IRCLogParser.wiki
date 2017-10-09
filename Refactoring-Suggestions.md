@@ -4,10 +4,10 @@
 1. Use pajek software for hierarchical community detection and visualization of large scale networks.    
 
 
-### Performance Bottlenecks ###
+## Performance Bottlenecks ##
 The [code base](https://github.com/prasadtalasila/IRCLogParser/tree/dev) has been run on slackware for the month of Jan 2013. Here are a few run time and memory consumption numbers.
 
-**Conversation Characteristics**    
+### Conversation Characteristics ###    
 
 | Date Range | Run Time  | Virtual Memory | Resident Memory |
 |:--------:|:----------:|:----------:|:----------:|
@@ -20,7 +20,7 @@ The [code base](https://github.com/prasadtalasila/IRCLogParser/tree/dev) has bee
 __Lesson__: solve [issue-175](https://github.com/prasadtalasila/IRCLogParser/issues/175) and simplify both `channel.conv_len_conv_refr_time()` and `channel.response_time()` functions.
 
 
-**Major Problem Areas**    
+### Message Exchange Graph ###    
 In the following table graph is a short notation for message exchange graph.    
 
 | Date Range | graph stats | generate graph  | save graph using dot | conversation characteristics |
@@ -34,7 +34,7 @@ generate graph is done using `network.message_number_graph()` function.
 save graph using dot command is done using `saver.draw_nx_graph()` function.    
 Both these functions involve drawing large graphs; that's why they are slower.
 
-
+### Plot of Infomaps Communities ###
 The performance of vis.plot_infomap_igraph() function.
 (memory consumption remains stable at 640MB of virtual memory for all cases)    
 
@@ -50,12 +50,20 @@ The performance of vis.plot_infomap_igraph() function.
 | 31 days (1 to 31 Jan, 2013) | 10 | 61 users, 3145 messages | 0.24 sec |
 | 31 days (1 to 31 Jan, 2013) | 20 | 27 users, 1915 messages | 0.11 sec |
 
-The performance of network.identify_hubs_and_experts() function.
+This function uses igraph.plot() which is the likely culprit for the delay.
+
+
+### HITS Algorithm ###
+
+The performance of network.identify_hubs_and_experts() function.    
 (memory consumption remains stable at 840MB of virtual memory for all cases)    
-This function internally makes a call to network.message_number_graph() function.    
+This function internally makes calls to network.message_number_graph() and networkx.hits() functions.    
 
 | Date Range | edge weight cutoff | graph size | execution time  | generate graph |
 |:----------:|:----------:|:----------:|:----------:|:----------:|
 | 31 days (1 to 31 Jan, 2013) | 10 |  | 480 sec | 213 sec |
 | 186 days (1-Jan to 30-Jun, 2013) | 10 |  | 2428 sec | 870 sec |
+
+Even after accounting for the time taken to generate the graph, HITS is an exponential algorithm.    
+
 
