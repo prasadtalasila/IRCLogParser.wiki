@@ -62,8 +62,10 @@ This function internally makes calls to network.message_number_graph() and netwo
 | Date Range | edge weight cutoff | graph size | execution time  | generate graph |
 |:----------:|:----------:|:----------:|:----------:|:----------:|
 | 31 days (1 to 31 Jan, 2013) | 10 | 61 users, 3145 messages | 480 sec | 213 sec |
+| 186 days (1-Jan to 30-Jun, 2013) | 0 | 768 users, 4707 messages | 2428 sec |  |
 | 186 days (1-Jan to 30-Jun, 2013) | 10 | 147 users, 588 messages | 2428 sec | 870 sec |
+| 186 days (1-Jan to 30-Jun, 2013) | 20 | 74 users, 244 messages | 2428 sec |  sec |
 
-Even after accounting for the time taken to generate the graph, HITS is an exponential algorithm.    
+Even after accounting for the time taken to generate the graph, HITS is an exponential algorithm. The running time of identify_hubs_and_experts() is also independent of the message cutoffs. This is because of the way the function is written. This function computes the complete message exchange graph each time it is called and then as a last step, truncates all the edges below a certain weight. It is better to pass a  message exchange graph to this function and ask it to compute HITS graph.    
 
 
