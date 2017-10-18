@@ -31,7 +31,7 @@ This document summarises the objectives of IRCLogParser which will be completed 
     1. ignore undirected messages
     2. All directed message exchanges are bilateral communications
 12. Use the signal processing concepts like convolution, auto-correlation, cross-correlation to identify time period of recurring phenomenon in communities.
-
+13. Separate users in new comers and experienced participants. Now repeat the analysis separately for these two categories of users. Are the results any different? The answer to this question, would enhance / decrease the significance of the questions raised in the research paper.
 
 
 ### Code Development
