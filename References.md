@@ -28,5 +28,5 @@ Visualization libraries - d3.js, processing.js, p5.js, processing programming la
 Spreadsheets libraries - [handsontable](https://handsontable.com/) works in browsers, [sheetjs](https://github.com/sheetjs/js-xlsx) works in nodejs and browser    
 
 [Testing Tools Taxonomy](https://wiki.python.org/moin/PythonTestingToolsTaxonomy)    
-Metrics libraries - [scales](https://github.com/Cue/scales), [graph-explorer](http://vimeo.github.io/graph-explorer/), [sentry](https://github.com/getsentry/sentry), [pyperformance](https://github.com/omergertel/pyformance)    
+Metrics libraries - [scales](https://github.com/Cue/scales), [graph-explorer](http://vimeo.github.io/graph-explorer/), [sentry](https://github.com/getsentry/sentry), [pyperformance](https://github.com/omergertel/pyformance), [statsd](https://github.com/etsy/statsd)    
 [fullstackpython](https://www.fullstackpython.com/) - curated list of python libraries    
