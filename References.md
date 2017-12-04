@@ -23,10 +23,15 @@ ELK stack
 
 Visualization - [catalogue](http://www.datavizcatalogue.com/index.html), [Mike Bostock](http://mbostock.github.io), [Jeff Heer](http://homes.cs.washington.edu/~jheer/)    
 
-Visualization libraries - d3.js, processing.js, p5.js, processing programming language, [survey](https://www.fastcompany.com/3029760/the-five-best-libraries-for-building-data-vizualizations), [processing vs d3](http://bedford.io/blog/performance-comparison/)    
+Visualization libraries - d3.js, processing.js, p5.js, processing programming language, [survey](https://www.fastcompany.com/3029760/the-five-best-libraries-for-building-data-vizualizations), [processing vs d3](http://bedford.io/blog/performance-comparison/)
+
+[Matplotlib](https://matplotlib.org/users/pyplot_tutorial.html)
+[Networkx](https://networkx.github.io/documentation/networkx-1.11/) - Networkx library for graph operations 
+ 
 [dash](https://plot.ly/products/dash/) - building beautiful web interfaces around plot.ly on Python    
 Spreadsheets libraries - [handsontable](https://handsontable.com/) works in browsers, [sheetjs](https://github.com/sheetjs/js-xlsx) works in nodejs and browser    
 
 [Testing Tools Taxonomy](https://wiki.python.org/moin/PythonTestingToolsTaxonomy)    
 Metrics libraries - [scales](https://github.com/Cue/scales), [graph-explorer](http://vimeo.github.io/graph-explorer/), [sentry](https://github.com/getsentry/sentry), [pyperformance](https://github.com/omergertel/pyformance), [statsd](https://github.com/etsy/statsd)    
 [fullstackpython](https://www.fullstackpython.com/) - curated list of python libraries    
+[python unittest](https://docs.python.org/2/library/unittest.html) - python standard unittest library
