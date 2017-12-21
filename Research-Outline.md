@@ -1,6 +1,6 @@
 ### Research
 
-This document summarises the objectives of IRCLogParser which will be completed from April 2017 - December 2017:
+This document summarises the objectives of IRCLogParser:
 1. Survey on usefulness of existing research results to OCC participants
 2. Overlapping Communities
 3. Identification of hubs and experts
