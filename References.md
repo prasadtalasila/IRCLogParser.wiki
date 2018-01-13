@@ -35,3 +35,4 @@ Spreadsheets libraries - [handsontable](https://handsontable.com/) works in brow
 Metrics libraries - [scales](https://github.com/Cue/scales), [graph-explorer](http://vimeo.github.io/graph-explorer/), [sentry](https://github.com/getsentry/sentry), [pyperformance](https://github.com/omergertel/pyformance), [statsd](https://github.com/etsy/statsd)    
 [fullstackpython](https://www.fullstackpython.com/) - curated list of python libraries    
 [python unittest](https://docs.python.org/2/library/unittest.html) - python standard unittest library
+mock libraries in Python - [mock](https://pypi.python.org/pypi/mock), [docs for mock](https://docs.python.org/dev/library/unittest.mock.html), mock reviews - [Toptal](https://www.toptal.com/python/an-introduction-to-mocking-in-python), ; [mockito](https://github.com/kaste/mockito-python)    
