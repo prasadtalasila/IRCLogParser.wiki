@@ -33,7 +33,10 @@ This document summarises the objectives of IRCLogParser:
 12. Use the signal processing concepts like convolution, auto-correlation, cross-correlation to identify time period of recurring phenomenon in communities.
 13. Separate users in new comers and experienced participants. Now repeat the analysis separately for these two categories of users. Are the results any different? The answer to this question, would enhance / decrease the significance of the questions raised in the research paper.
 14. Emotional classification of text. See example of stackoverflow [paper](https://arxiv.org/pdf/1708.03892.pdf) and [github code](https://github.com/collab-uniba/Emotion_and_Polarity_SO)
-
+15. Improve **User Profile** using topic modeling    
+>15a. Use Latent Dirichlet Allocation (LDA) to create topics of a channel / multi-channels. See Python LDA tutorials - [1](https://medium.com/mlreview/topic-modeling-with-scikit-learn-e80d33668730), [2](https://www.analyticsvidhya.com/blog/2016/08/beginners-guide-to-topic-modeling-in-python/)    
+>15b. Use online LDA to perform stream computation. If needed, there is a distributed LDA as well.
+>15c. As of 2017, __autoencoders__ with customized loss functions is the state of the art way to perform loss modeling.
 
 ### Code Development
 1. Profiling ( Memory and Time )
