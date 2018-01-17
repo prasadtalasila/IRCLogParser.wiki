@@ -28,7 +28,7 @@ mock libraries in Python - [mock](https://pypi.python.org/pypi/mock), [docs for 
 
 
 ### Similar Tools ###
-[Codeface](https://siemens.github.io/codeface/index.html#/home) - Framework and web frontend for analysing technical and social aspects of software development.
+[Codeface](https://siemens.github.io/codeface/index.html#/home) - Framework and web frontend for analysing technical and social aspects of software development. [github](https://github.com/siemens/codeface)    
 
 ### General References ###
 [Sphynx](http://www.sphinx-doc.org/) - documentation tool    
