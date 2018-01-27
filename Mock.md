@@ -19,3 +19,54 @@ Mocks should be handled very carefully as what value to be returned is entirely 
 3. [Mockito Library](http://mockito-python.readthedocs.io/en/latest/)
 
 This guide primarily covers [unittest.mock](https://docs.python.org/3/library/unittest.mock.html) and comparison between the unittest.mock package and Mockito Library.
+
+## Patching API Calls
+Patch can be used as a decorator to the test function, taking a string naming the function that will be patched as an argument.The patch() decorator/context manager makes it easy to mock classes or objects in a module under test. The object you specify will be replaced with a mock (or other object) during the test and restored when the test ends. The mock object is then passed on to the test function. Code eg:
+````python
+@patch("classA.func1")
+def test_func(self,mock_func1)
+````
+If there are multiple functions to be patched then the decorator closest to the test function declaration is called first and the the first object passed onto the test function definition. Code eg:
+````python
+@patch("classA.func1")
+@patch("classA.func2")
+def test_func(self,mock_func2,mock_func1)
+````
+### What to patch
+While patching one needs to be very careful to what one patches. It might not be as obvious as it might seem. There are two ways in which a module is imported. Depending on the way it is imported, the patch calls are made.
+#### `import moduleA`
+When importing this way the patch call be as follows:
+````python
+#my_module.py
+import moduleA
+def func()
+````
+````python
+@patch("moduleA.classX")
+def test_func(self,mock_classX)
+````
+#### `from moduleA import classX`
+When importing this way, one must bear in mind that due to the semantics of the from ... import ... statement, the classes and functions are imported into the current namespace. So the patch should be:
+````python
+#my_module.py
+from moduleA import classX
+def func()
+````
+````python
+@patch("my_module.classX")
+def test_func(self,mock_classX)
+````
+By default, these arguments are instances of MagicMock, which is unittest.mock's default mocking object. You can define the behavior of the patched function by setting attributes on the returned MagicMock instance.
+
+### MagicMock
+MagicMock objects provide a simple mocking interface that allows you to set the return value or other behavior of the function or object creation call that you patched. This allows you to fully define the behavior of the call and avoid creating real objects. We'll now discuss some attributes of MagicMock instance:
+####return_value
+####side_effect
+####spec
+####call_args
+
+### Examples
+#### Testing void functions with mock
+#### Mocking config parameters
+
+###Comparison of unittest.mock and Mockito Library
