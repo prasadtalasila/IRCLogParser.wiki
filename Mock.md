@@ -60,13 +60,29 @@ By default, these arguments are instances of MagicMock, which is unittest.mock's
 
 ### MagicMock
 MagicMock objects provide a simple mocking interface that allows you to set the return value or other behavior of the function or object creation call that you patched. This allows you to fully define the behavior of the call and avoid creating real objects. We'll now discuss some attributes of MagicMock instance:
-####return_value
-####side_effect
-####spec
-####call_args
+#### return_value
+The return_value attribute on the MagicMock instance passed into your test function allows you to choose what the patched callable returns. In most cases, you'll want to return a mock version of what the callable would normally return. This can be JSON, an iterable, a value, an instance of the real response object, a MagicMock pretending to be the response object, or just about anything else. When patching objects, the patched call is the object creation call, so the return_value of the MagicMock should be a mock object, which could be another MagicMock.
+
+#### side_effect
+Side Effect is used when you want to redirect the API call to another function, to raise an exception, handle multiple calls of the function.  Code eg:
+````python
+def mock_call(args)
+--------------
+@patch("classA.func1")
+def test_func(self,mock_func1)
+mock_func1.call1.side_effect = mock_call
+````
+#### spec
+The MagicMock object behaves as if it has all the attributes of all the API's. For example- You might have to patch the plot function of the matplotlib.pyplot library but accidently patch the savefig function. The MagicMock object returned will still behave as though it has all the attributes of savefig even though we modeled it for plot function.
+The solution to this is to spec the MagicMock when creating it, using the spec keyword argument: MagicMock(spec=Response). This creates a MagicMock that will only allow access to attributes and methods that are in the class from which the MagicMock is specced. Attempting to access an attribute not in the originating object will raise an AttributeError, just like the real object would. A safe usage of it is by passing an argument to the patch decorator `@patch("matplotlib.pyplot.plot",autospec=True)`
+#### call_args
 
 ### Examples
 #### Testing void functions with mock
 #### Mocking config parameters
 
-###Comparison of unittest.mock and Mockito Library
+### Comparison of unittest.mock and Mockito Library
+### References
+1. https://docs.python.org/3/library/unittest.mock.html#unittest.mock.Mock.return_value
+2. https://blog.fugue.co/2016-02-11-python-mocking-101.html
+3. https://stackoverflow.com/questions/16162015/mocking-python-function-based-on-input-arguments
