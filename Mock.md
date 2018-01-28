@@ -75,11 +75,62 @@ mock_func1.call1.side_effect = mock_call
 #### spec
 The MagicMock object behaves as if it has all the attributes of all the API's. For example- You might have to patch the plot function of the matplotlib.pyplot library but accidently patch the savefig function. The MagicMock object returned will still behave as though it has all the attributes of savefig even though we modeled it for plot function.
 The solution to this is to spec the MagicMock when creating it, using the spec keyword argument: MagicMock(spec=Response). This creates a MagicMock that will only allow access to attributes and methods that are in the class from which the MagicMock is specced. Attempting to access an attribute not in the originating object will raise an AttributeError, just like the real object would. A safe usage of it is by passing an argument to the patch decorator `@patch("matplotlib.pyplot.plot",autospec=True)`
+
 #### call_args
+This is either None (if the mock hasn’t been called), or the arguments that the mock was last called with. This will be in the form of a tuple: the first member is any ordered arguments the mock was called with (or an empty tuple) and the second member is any keyword arguments (or an empty dictionary)
+
+#### mock_calls
+mock_calls records all calls to the mock object, its methods, magic methods and return value mocks.
+
+#### assert_called[_once]
+ Assert that the function call being was called at least once [exactly once]. Usage not recommended. Instead use `assert mock.call_count == 1`
+
+#### assert_called_[once_]with(*args)
+ Assert that the mock was called with the specified arguments. This is especially useful when unit testing a void function.
 
 ### Examples
 #### Testing void functions with mock
+````python
+def plot_data (data, output_directory, output_file_name):
+    x_data, y_data = (d for d in data)
+
+    x = np.array(x_data)
+    y = np.array(y_data)
+
+    plt.figure()
+    plt.plot(x, y, 'b-', label="Data")
+    
+    plt.legend()
+    # plt.show()
+    saver.check_if_dir_exists(output_directory)
+    plt.savefig(output_directory + "/" + output_file_name + ".png")
+    plt.close()
+````
+````python
+@patch("matplotlib.pyplot.plot", autospec=True)
+@patch("matplotlib.pyplot.savefig", autospec=True)
+def test_plot_data(self, mock_savefig, mock_plot):
+	data = ([[0, 1, 2, 3, 4, 5, 6, 7, 8], [0, 2, 4, 6, 8, 10, 12, 14, 16]])
+	x_data, y_data = (d for d in data)
+	x = np.array(x_data)
+	y = np.array(y_data)
+
+	vis.plot_data(data, current_dir, 'test')
+	np.testing.assert_array_equal(x, mock_plot.call_args[0][0])
+	np.testing.assert_array_equal(y, mock_plot.call_args[0][1])
+	plt.savefig.assert_called_once_with(current_dir + "/" + "test" + ".png")
+````
 #### Mocking config parameters
+````python
+@data(([0, 1, 2, 3, 4, 5], [0, 1, 2, 3, 4, 5], [1, 0, 1, 0]))
+@unpack
+@patch("lib.config.USE_PYPLOT", 1)
+def test_calc_plot_linear_fit_use_pylpot(self, x_in, y_in, expected_result):
+	output = vis.calc_plot_linear_fit(x_in, y_in, current_dir, "linear_plot_test")
+	# remove the image generated from plot function
+	os.remove(current_dir + '/linear_plot_test.png')
+	assert np.allclose(output, expected_result)
+````
 
 ### Comparison of unittest.mock and Mockito Library
 ### References
