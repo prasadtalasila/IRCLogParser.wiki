@@ -68,4 +68,6 @@ This function internally makes calls to network.message_number_graph() and netwo
 
 Even after accounting for the time taken to generate the graph, HITS is an exponential algorithm. The running time of identify_hubs_and_experts() is also independent of the message cutoffs. This is because of the way the function is written. This function computes the complete message exchange graph each time it is called and then as a last step, truncates all the edges below a certain weight. It is better to pass a  message exchange graph to this function and ask it to compute HITS graph.    
 
+1. degree_analysis_on_graph() function has date parameter. The parameter remains unused and can be removed.
+1. The repository size has grown beyond 100MB, mainly because of increase in the size of test data files. We need to shrink the repository.
 
