@@ -21,7 +21,12 @@ Mocks should be handled very carefully as what value to be returned is entirely 
 This guide primarily covers [unittest.mock](https://docs.python.org/3/library/unittest.mock.html) and comparison between the unittest.mock package and Mockito Library.
 
 ## Patching API Calls
-Patch can be used as a decorator to the test function, taking a string naming the function that will be patched as an argument.The patch() decorator/context manager makes it easy to mock classes or objects in a module under test. The object you specify will be replaced with a mock (or other object) during the test and restored when the test ends. The mock object is then passed on to the test function. Code eg:
+Patch can be used as a decorator to the test function. Patch takes the name of the function that will be patched as an argument. 
+```python
+example needed
+```
+
+The patch() decorator/context manager makes it easy to mock classes or objects in a module under test. The object you specify will be replaced with a mock (or other object) during the test and restored when the test ends. The mock object is then passed on to the test function. Code eg:
 ````python
 @patch("classA.func1")
 def test_func(self,mock_func1)
