@@ -22,10 +22,6 @@ This guide primarily covers [unittest.mock](https://docs.python.org/3/library/un
 
 ## Patching API Calls
 Patch can be used as a decorator to the test function. Patch takes the name of the function that will be patched as an argument. 
-```python
-example needed
-```
-
 The patch() decorator/context manager makes it easy to mock classes or objects in a module under test. The object you specify will be replaced with a mock (or other object) during the test and restored when the test ends. The mock object is then passed on to the test function. Code eg:
 ````python
 @patch("classA.func1")
@@ -67,15 +63,62 @@ By default, these arguments are instances of MagicMock, which is unittest.mock's
 MagicMock objects provide a simple mocking interface that allows you to set the return value or other behavior of the function or object creation call that you patched. This allows you to fully define the behavior of the call and avoid creating real objects. We'll now discuss some attributes of MagicMock instance:
 #### return_value
 The return_value attribute on the MagicMock instance passed into your test function allows you to choose what the patched callable returns. In most cases, you'll want to return a mock version of what the callable would normally return. This can be JSON, an iterable, a value, an instance of the real response object, a MagicMock pretending to be the response object, or just about anything else. When patching objects, the patched call is the object creation call, so the return_value of the MagicMock should be a mock object, which could be another MagicMock.
+````python
+classA(obj):
+   def myfunc(self,a,b):
+       -----------
+````
+````python
+@patch("classA.myfunc")
+def test_some_func(self,mock_myfunc):
+    mock_myfunc.return_value = 3
+    print classA.myfunc(10,5)
+    #Output: 3
+````
 
 #### side_effect
 Side Effect is used when you want to redirect the API call to another function, to raise an exception, handle multiple calls of the function.  Code eg:
 ````python
+# redirect the API call to another function
 def mock_call(args)
 --------------
 @patch("classA.func1")
 def test_func(self,mock_func1)
-mock_func1.call1.side_effect = mock_call
+mock_func1.side_effect = mock_call
+````
+````python
+# raises an exception
+@patch("classA.func1")
+def test_func(self,mock_func1)
+mock_func1.side_effect = KeyError
+````
+````python
+# return an iterable(i.e. return a new value each time the function is called)
+@patch("classA.func1")
+def test_func(self,mock_func1)
+mock_func1.side_effect = [1,2,3,4,5]
+print classA.func1()
+# 1
+print classA.func1()
+# 2
+print classA.func1()
+# 3
+print classA.func1()
+# 4
+````
+````python
+# return an iterable(i.e. return a specific value each time the function is called)
+vals = {(1, 2): 1, (2, 3): 2}
+def side_effect_return(*args):
+    return vals[args]
+
+@patch("classA.func1")
+def test_func(self,mock_func1)
+mock_func1.side_effect = side_effect_return
+print classA.func1((1,2)
+# 1
+print classA.func1((2,3)
+# 2
 ````
 #### spec
 The MagicMock object behaves as if it has all the attributes of all the API's. For example- You might have to patch the plot function of the matplotlib.pyplot library but accidently patch the savefig function. The MagicMock object returned will still behave as though it has all the attributes of savefig even though we modeled it for plot function.
