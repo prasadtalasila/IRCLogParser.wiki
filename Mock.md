@@ -66,7 +66,7 @@ The return_value attribute on the MagicMock instance passed into your test funct
 ````python
 classA(obj):
    def myfunc(self,a,b):
-       -----------
+       ...
 ````
 ````python
 @patch("classA.myfunc")
@@ -80,17 +80,19 @@ def test_some_func(self,mock_myfunc):
 Side Effect is used when you want to redirect the API call to another function, to raise an exception, handle multiple calls of the function.  Code eg:
 ````python
 # redirect the API call to another function
-def mock_call(args)
---------------
+def fake_func(args)
+    return sum(args)
 @patch("classA.func1")
 def test_func(self,mock_func1)
-mock_func1.side_effect = mock_call
+   mock_func1.side_effect = fake_func
+   print classA.func1(1,2,3,4)
+   # 10
 ````
 ````python
 # raises an exception
 @patch("classA.func1")
 def test_func(self,mock_func1)
-mock_func1.side_effect = KeyError
+    mock_func1.side_effect = KeyError
 ````
 ````python
 # return an iterable(i.e. return a new value each time the function is called)
