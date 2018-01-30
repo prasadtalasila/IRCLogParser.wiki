@@ -62,7 +62,7 @@ By default, these arguments are instances of MagicMock, which is unittest.mock's
 ### MagicMock
 MagicMock objects provide a simple mocking interface that allows you to set the return value or other behavior of the function or object creation call that you patched. This allows you to fully define the behavior of the call and avoid creating real objects. We'll now discuss some attributes of MagicMock instance:
 #### return_value
-The return_value attribute on the MagicMock instance passed into your test function allows you to choose what the patched callable returns. In most cases, you'll want to return a mock version of what the callable would normally return. This can be JSON, an iterable, a value, an instance of the real response object, a MagicMock pretending to be the response object, or just about anything else. When patching objects, the patched call is the object creation call, so the return_value of the MagicMock should be a mock object, which could be another MagicMock.
+The return_value attribute on the MagicMock instance passed into your test function allows you to choose what the patched callable returns. In most cases, you'll want to return a mock version of what the callable would normally return. This can be JSON, an iterable, a value, an instance of the real response object, a MagicMock pretending to be the response object, or just about anything else. When patching objects, then it's essentially patching the object creation call. So, the return value of the MagicMock instance should be a mock object (the object of type for which original call was made but with our desired parameters). This returned object could be another MagicMock object.
 ````python
 classA(obj):
    def myfunc(self,a,b):
@@ -98,15 +98,15 @@ def test_func(self,mock_func1)
 # return an iterable(i.e. return a new value each time the function is called)
 @patch("classA.func1")
 def test_func(self,mock_func1)
-mock_func1.side_effect = [1,2,3,4,5]
-print classA.func1()
-# 1
-print classA.func1()
-# 2
-print classA.func1()
-# 3
-print classA.func1()
-# 4
+    mock_func1.side_effect = [1,2,3,4,5]
+    print classA.func1()
+    # 1
+    print classA.func1()
+    # 2
+    print classA.func1()
+    # 3
+    print classA.func1()
+    # 4
 ````
 ````python
 # return an iterable(i.e. return a specific value each time the function is called)
@@ -116,11 +116,11 @@ def side_effect_return(*args):
 
 @patch("classA.func1")
 def test_func(self,mock_func1)
-mock_func1.side_effect = side_effect_return
-print classA.func1((1,2)
-# 1
-print classA.func1((2,3)
-# 2
+    mock_func1.side_effect = side_effect_return
+    print classA.func1((1,2)
+    # 1
+    print classA.func1((2,3)
+    # 2
 ````
 #### spec
 The MagicMock object behaves as if it has all the attributes of all the API's. For example- You might have to patch the plot function of the matplotlib.pyplot library but accidently patch the savefig function. The MagicMock object returned will still behave as though it has all the attributes of savefig even though we modeled it for plot function.
