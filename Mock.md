@@ -62,7 +62,8 @@ By default, these arguments are instances of MagicMock, which is unittest.mock's
 ### MagicMock
 MagicMock objects provide a simple mocking interface that allows you to set the return value or other behavior of the function or object creation call that you patched. This allows you to fully define the behavior of the call and avoid creating real objects. We'll now discuss some attributes of MagicMock instance:
 #### return_value
-The return_value attribute on the MagicMock instance passed into your test function allows you to choose what the patched callable returns. In most cases, you'll want to return a mock version of what the callable would normally return. This can be JSON, an iterable, a value, an instance of the real response object, a MagicMock pretending to be the response object, or just about anything else. When patching objects, then it's essentially patching the object creation call. So, the return value of the MagicMock instance should be a mock object (the object of type for which original call was made but with our desired parameters). This returned object could be another MagicMock object.
+The return_value attribute on the MagicMock instance passed into your test function allows you to choose what the patched callable returns. In most cases, you'll want to return a mock version of what the callable would normally return. This can be JSON, an iterable, a value, an instance of the real response object, a MagicMock pretending to be the response object, or just about anything else. If you want to return a function consider using side_effect.  
+When patching objects, then it's essentially patching the object creation call. So, the return value of the MagicMock instance should be a mock object (the object of type for which original call was made but with our desired parameters). This returned object could be another MagicMock object.
 ````python
 classA(obj):
    def myfunc(self,a,b):
@@ -75,7 +76,13 @@ def test_some_func(self,mock_myfunc):
     print classA.myfunc(10,5)
     #Output: 3
 ````
-
+````python
+@patch("classA.myfunc")
+def test_some_func(self,mock_myfunc):
+    mock_myfunc.return_value = 3
+    print classA.myfunc(10,5)
+    #Output: 3
+````
 #### side_effect
 Side Effect is used when you want to redirect the API call to another function, to raise an exception, handle multiple calls of the function.  Code eg:
 ````python
@@ -123,17 +130,17 @@ def test_func(self,mock_func1)
     # 2
 ````
 #### spec
-The MagicMock object behaves as if it has all the attributes of all the API's. For example- You might have to patch the plot function of the matplotlib.pyplot library but accidently patch the savefig function. The MagicMock object returned will still behave as though it has all the attributes of savefig even though we modeled it for plot function.
+The MagicMock object behaves as if it has all the attributes of all the API's. For example- You might have to patch the plot function of the matplotlib.pyplot library but accidently patch the savefig function. The MagicMock object returned will still behave as though it has all the attributes of savefig even though we modeled it for plot function.  
 The solution to this is to spec the MagicMock when creating it, using the spec keyword argument: MagicMock(spec=Response). This creates a MagicMock that will only allow access to attributes and methods that are in the class from which the MagicMock is specced. Attempting to access an attribute not in the originating object will raise an AttributeError, just like the real object would. A safe usage of it is by passing an argument to the patch decorator `@patch("matplotlib.pyplot.plot",autospec=True)`
 
 #### call_args
-This is either None (if the mock hasn’t been called), or the arguments that the mock was last called with. This will be in the form of a tuple: the first member is any ordered arguments the mock was called with (or an empty tuple) and the second member is any keyword arguments (or an empty dictionary)
+This is either None (if the mock hasn’t been called), or the arguments that the mock was last called with. This will be in the form of a tuple: the first member is any ordered arguments the mock was called with (or an empty tuple) and the second member is any keyword arguments (or an empty dictionary). This is very helpful when you want to use `assert_called_once_with` and there are multiple arrays being passed. [Example](https://github.com/prasadtalasila/IRCLogParser/wiki/Mock#testing-void-functions-with-mock) 
 
 #### mock_calls
 mock_calls records all calls to the mock object, its methods, magic methods and return value mocks.
 
 #### assert_called[_once]
- Assert that the function call being was called at least once [exactly once]. Usage not recommended. Instead use `assert mock.call_count == 1`
+ Assert that the function call being was called at least once [exactly once]. **Usage not recommended**. Instead use `assert mock.call_count == 1`
 
 #### assert_called_[once_]with(*args)
  Assert that the mock was called with the specified arguments. This is especially useful when unit testing a void function.
@@ -183,19 +190,6 @@ def test_calc_plot_linear_fit_use_pylpot(self, x_in, y_in, expected_result):
 ````
 ### Console Mock Coding Idioms
 1. Do not check for intermediate return values in a function. Follow unittest guidelines of supplying an input and then checking the output of the function. What happens inside the function is supposed to be a black box. This ensures that if in the future the code of the function changes to use some other module but the essence of the function is still the same, then the unittest can be run directly to check if there's any flaw in the new code.
-
-### Comparison of unittest.mock and Mockito Library
-1. In mockito you always specify concrete arguments (a call signature), and its outcome, usually a return value via thenReturn or a raised exception via thenRaise. That effectively turns function calls into constants for the time of the test. eg
-````python
-from mockito import when
-# stub `os.path.exists`
-when(os.path).exists('/foo').thenReturn(True)
-os.path.exists('/foo') # => True
-os.path.exists('/bar') # -> throws unexpected invocation
-````
-2. While in unittest.mock the MagicMock objects assumed to possess all attributes, Mockito is very picky. The test will fail if we try to access a non-existent function.
-
-3. In mockito you can specify return values for each set of call arguments. Using `when....then` the return values of a function can be specified for a specific set of arguments. But in unittest.mock, this can be implemented using `side_effect` by defining a separate module or by arranging the return values in a list so that whenever the first call is made irrespective of the arguments the first value is returned, with second call, the second element in the list is returned and so on.
 
 ### References
 1. https://docs.python.org/3/library/unittest.mock.html#unittest.mock.Mock.return_value
