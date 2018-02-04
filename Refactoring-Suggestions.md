@@ -3,7 +3,7 @@
 1. Right now we consider input lines as unstructured text. If we create a structure for each line as {timestamp, sender, receiver, message}, we might be able to index and process the input must faster.
 1. Use the Python's map-reduce functions to process the input very quickly.
 1. Functional programming concepts of Python can be used to simplify the lot of inner functions. See [overview](https://docs.python.org/2/howto/functional.html), tutorials -  [1](https://www.protechtraining.com/bookshelf/python_fundamentals_tutorial/functional_programming?ncr=1), [2](https://realpython.com/blog/python/inner-functions-what-are-they-good-for/)
-1. Use concurrency to reduce the analysis time. We can use python multiprocessing module for introducing concurrency into the project. 
+1. Use concurrency to reduce the analysis time. We can use python multiprocessing module for introducing concurrency into the project. (see [issue #174](https://github.com/prasadtalasila/IRCLogParser/issues/174)) 
 1. degree_analysis_on_graph() function has date parameter. The parameter remains unused and can be removed.
 1. The repository size has grown beyond 100MB, mainly because of increase in the size of test data files. We need to shrink the repository.
 1. Use pajek software for hierarchical community detection and visualization of large scale networks.    
