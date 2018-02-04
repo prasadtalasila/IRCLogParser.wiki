@@ -1,6 +1,10 @@
 1. Use better data structures (may be radix tree) for nicknames, keywords, chat logs.
+1. Right now we consider input lines as unstructured text. If we create a structure for each line as {timestamp, sender, receiver, message}, we might be able to index and process the input must faster.
+1. Use the Python's map-reduce functions to process the input very quickly.
 1. Functional programming concepts of Python can be used to simplify the lot of inner functions. See [overview](https://docs.python.org/2/howto/functional.html), tutorials -  [1](https://www.protechtraining.com/bookshelf/python_fundamentals_tutorial/functional_programming?ncr=1), [2](https://realpython.com/blog/python/inner-functions-what-are-they-good-for/)
 1. Use concurrency to reduce the analysis time. We can use python multiprocessing module for introducing concurrency into the project. 
+1. degree_analysis_on_graph() function has date parameter. The parameter remains unused and can be removed.
+1. The repository size has grown beyond 100MB, mainly because of increase in the size of test data files. We need to shrink the repository.
 1. Use pajek software for hierarchical community detection and visualization of large scale networks.    
 
 
@@ -68,8 +72,3 @@ This function internally makes calls to network.message_number_graph() and netwo
 
 Even after accounting for the time taken to generate the graph, HITS is an exponential algorithm. The running time of identify_hubs_and_experts() is also independent of the message cutoffs. This is because of the way the function is written. This function computes the complete message exchange graph each time it is called and then as a last step, truncates all the edges below a certain weight. It is better to pass a  message exchange graph to this function and ask it to compute HITS graph.    
 
-1. degree_analysis_on_graph() function has date parameter. The parameter remains unused and can be removed.
-1. The repository size has grown beyond 100MB, mainly because of increase in the size of test data files. We need to shrink the repository.
-
-1. Use the Python's map-reduce functions to process the input very quickly.
-1. Right now we consider input lines as unstructured text. If we create a structure for each line as {timestamp, sender, receiver, message}, we might be able to index and process the input must faster.
