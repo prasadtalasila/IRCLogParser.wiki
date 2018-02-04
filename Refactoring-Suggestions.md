@@ -10,6 +10,9 @@
 1. Use pajek software for hierarchical community detection and visualization of large scale networks.    
 1. Remove percentile cutoff from functions of channel.py. That way, we can complete analysis for all users and then apply different statistical cutoffs as filters (see [issue #175](https://github.com/prasadtalasila/IRCLogParser/issues/175))
 1. Migrate all the plotting requirements from plotly to d3.js, see [issue #108](https://github.com/prasadtalasila/IRCLogParser/issues/108) and [issue #170](https://github.com/prasadtalasila/IRCLogParser/issues/170).
+1. We need a polymorphic graph reduction function, see [issue #179](https://github.com/prasadtalasila/IRCLogParser/issues/179).
+1. Remove repetition of work done by various functions across modules and make the functions composable. See [issue #177](https://github.com/prasadtalasila/IRCLogParser/issues/177), 
+
 
 ## Performance Bottlenecks ##
 The [code base](https://github.com/prasadtalasila/IRCLogParser/tree/dev) has been run on slackware for the month of Jan 2013. Here are a few run time and memory consumption numbers.
