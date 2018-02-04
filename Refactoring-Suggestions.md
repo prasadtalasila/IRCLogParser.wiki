@@ -71,3 +71,5 @@ Even after accounting for the time taken to generate the graph, HITS is an expon
 1. degree_analysis_on_graph() function has date parameter. The parameter remains unused and can be removed.
 1. The repository size has grown beyond 100MB, mainly because of increase in the size of test data files. We need to shrink the repository.
 
+1. Use the Python's map-reduce functions to process the input very quickly.
+1. Right now we consider input lines as unstructured text. If we create a structure for each line as {timestamp, sender, receiver, message}, we might be able to index and process the input must faster.
