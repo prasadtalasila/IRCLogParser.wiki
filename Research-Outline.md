@@ -2,7 +2,7 @@
 
 This document summarises the objectives of IRCLogParser:
 1. Survey on usefulness of existing research results to OCC participants
-1. Overlapping Communities
+1. Overlapping Communities, see [issue #142](https://github.com/prasadtalasila/IRCLogParser/issues/142).
 1. Calculate conversation characteristics separately for new and experienced users (see [issue #195](https://github.com/prasadtalasila/IRCLogParser/issues/195))
 1. Calculate conversation characteristics for most active and least active hours (see [issue #194](https://github.com/prasadtalasila/IRCLogParser/issues/194)).
 1. Use statistical distribution to determine an automatic cutoff for the minimum number of words spoken by a user ([see issue #192](https://github.com/prasadtalasila/IRCLogParser/issues/192)).
