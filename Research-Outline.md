@@ -3,26 +3,28 @@
 This document summarises the objectives of IRCLogParser:
 1. Survey on usefulness of existing research results to OCC participants
 1. Overlapping Communities
+1. Calculate conversation characteristics separately for new and experienced users (see [issue #195](https://github.com/prasadtalasila/IRCLogParser/issues/195))
+1. Calculate conversation characteristics for most active and least active hours (see [issue #194](https://github.com/prasadtalasila/IRCLogParser/issues/194)).
 1. Identification of hubs and experts
-    1. Graph ( HITS )\
-    1. Text ( See keywords and overlap )\
+    1. Graph ( HITS )
+    1. Text ( See keywords and overlap )
     1. Expertise identification using N-gram text mining analysis
 1. Graph Motifs
 1. MultiChannel Network Analysis
-    1. Birth, growth and evolution of multiple channels with common users. A channel gives birth to another channel if a user of a channel starts a new channel.\
-    1. Multidimensional network analysis of all channels\
-    1. Merged network analysis of all channels\
-    1. Analysis and visualization using muxViz - [github](https://github.com/manlius/muxViz) and [website](http://muxviz.net/); \
+    1. Birth, growth and evolution of multiple channels with common users. A channel gives birth to another channel if a user of a channel starts a new channel.
+    1. Multidimensional network analysis of all channels
+    1. Merged network analysis of all channels
+    1. Analysis and visualization using muxViz - [github](https://github.com/manlius/muxViz) and [website](http://muxviz.net/); 
     1. Clustering of evolving networks, see [survey](http://arxiv.org/abs/1401.3516)
 1. Identifying conversations
-    1. Include undirected Messages\
+    1. Include undirected Messages
     1. Identify multiparty conversations
 1. Time Decaying Graphs
 1. Topic/Opinion Propagation  
     * Ref: Publication by Prof. Niloy Ganguly
 1. Stream processing - Incremental computation on newly added logs
-    1. Graph addition\
-    1. Predictions on conversations, response times, potential experts.\
+    1. Graph addition
+    1. Predictions on conversations, response times, potential experts.
     1. Customize results based on User interest query 
 1. Melding of [Gource visualization](http://gource.io/) / [Logstalgia](http://logstalgia.io/) with time varying analysis
 1. Proper conversation threads built from message logs    
