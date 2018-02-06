@@ -78,3 +78,17 @@ This function internally makes calls to network.message_number_graph() and netwo
 
 Even after accounting for the time taken to generate the graph, HITS is an exponential algorithm. The running time of identify_hubs_and_experts() is also independent of the message cutoffs. This is because of the way the function is written. This function computes the complete message exchange graph each time it is called and then as a last step, truncates all the edges below a certain weight. It is better to pass a  message exchange graph to this function and ask it to compute HITS graph.    
 
+## Specific Refactoring Ideas
+### Reader
+1. Rather than loading all log data and storing it in raw format, we can preprocess the raw data into a meaningful format that helps reduce the runtime of analysis.
+1a. The general format and interesting data present in one line of log data is
+    <timestamp> <sender's nick> <receiver's nick> <message>
+Generalising the format we can represent the log data as -
+   - <type> <timestamp> <sender's nick> <receiver's nick, (optional)> <message>
+   - type can be login message, logout message, channel exit message, a general message (message sent from one user with a specific receiver) , a conversation message (message directed to specific user)
+
+Data Structure: dict with keys as token type.
+
+### Message Exchange Graph
+[Line 75 - 79](https://github.com/prasadtalasila/IRCLogParser/blob/master/lib/analysis/network.py#L76) are useless and can be moved outside the for loop.
+
