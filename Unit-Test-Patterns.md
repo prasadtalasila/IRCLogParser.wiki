@@ -7,7 +7,7 @@
  mock_util.rec_list_splice.side_effect = util.load_from_disk(current_directory+ "/data/message_number_graph/rec_list_splice")
 ```
 
-The mock library iterates over the list and returns the next item from the list every time the mocked function is called. Another way would be to define our own side_effects.
+The `/data/message_number_graph/rec_list_splice` file contains a list. Once assigned as side_effect to mock_util.rec_list_splice() function, the mock library iterates over the list and returns the next item from the list every time the mocked function is called. Another way would be to define our own side_effects.
 
 ```python
 def explicit_side_effect(args):  
@@ -23,7 +23,7 @@ def rec_list_splice(rec_list):
     rec_list[1] = rec_list[1][rec_list[1].find(">") + 1:len(rec_list[1])][1:]
     return rec_list
 ```
-In rec_list_splice function a explicit return is added, even though not required in the code, it helps while writing tests and is coherent with out way of using side_effects.
+In rec_list_splice() function a explicit return is added, even though not required in the code, it helps while writing tests and is coherent with out way of using side_effects.
 
 ### Mocking print statements
 - Use StringIO to redirect print statements to a python object.
