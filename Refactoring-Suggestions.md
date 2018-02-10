@@ -1,17 +1,25 @@
 ### General Refactoring Ideas:
+1. Move config.py to the directory of user drivers (top level for now). See [issue #178](https://github.com/prasadtalasila/IRCLogParser/issues/178).
+1. Remove plot.ly credentials from config.py. See [issue #187](https://github.com/prasadtalasila/IRCLogParser/issues/187).
+1. Move util functions from channel.py to util.py. See [issue #176](https://github.com/prasadtalasila/IRCLogParser/issues/176).
+1. degree_analysis_on_graph() function has date parameter. The parameter remains unused and can be removed.
+1. Remove percentile cutoff from functions of channel.py. That way, we can complete analysis for all users and then apply different statistical cutoffs as filters (see [issue #175](https://github.com/prasadtalasila/IRCLogParser/issues/175)).
+1. Port correlation analysis from Ubuntu drivers to lib/. See [issue #182](https://github.com/prasadtalasila/IRCLogParser/issues/182).
+1. Modify the heatmap function to work with flexible time range. For now, it only works with days. See [issue #151](https://github.com/prasadtalasila/IRCLogParser/issues/151).
 1. Use loggers and move the debug messages away from terminal to files, see [issue #74](https://github.com/prasadtalasila/IRCLogParser/issues/74).
+1. Remove repetition of work done by various functions across modules and make the functions composable. See [issue #177](https://github.com/prasadtalasila/IRCLogParser/issues/177), 
 1. Use better data structures (may be radix tree) for nicknames, keywords, chat logs.
 1. Right now we consider input lines as unstructured text. If we create a structure for each line as {timestamp, sender, receiver, message}, we might be able to index and process the input must faster.
-1. Use the Python's map-reduce functions to process the input very quickly.
-1. Functional programming concepts of Python can be used to simplify the lot of inner functions. See [overview](https://docs.python.org/2/howto/functional.html), tutorials -  [1](https://www.protechtraining.com/bookshelf/python_fundamentals_tutorial/functional_programming?ncr=1), [2](https://realpython.com/blog/python/inner-functions-what-are-they-good-for/)
+1. Use the Python's map-reduce functions to process the input very quickly. We can also improve the in-memory representation of the logs using memory mapped files or iter tools. See [issue #78](https://github.com/prasadtalasila/IRCLogParser/issues/78).
 1. Use concurrency to reduce the analysis time. We can use python multiprocessing module for introducing concurrency into the project. (see [issue #174](https://github.com/prasadtalasila/IRCLogParser/issues/174)) 
-1. degree_analysis_on_graph() function has date parameter. The parameter remains unused and can be removed.
-1. The repository size has grown beyond 100MB, mainly because of increase in the size of test data files. We need to shrink the repository.
+1. Functional programming concepts of Python can be used to simplify the lot of inner functions. See [overview](https://docs.python.org/2/howto/functional.html), tutorials -  [1](https://www.protechtraining.com/bookshelf/python_fundamentals_tutorial/functional_programming?ncr=1), [2](https://realpython.com/blog/python/inner-functions-what-are-they-good-for/)
+1. Use profiler to get time and memory performance of different functions. See [issue #67](https://github.com/prasadtalasila/IRCLogParser/issues/67) and [issue #171](https://github.com/prasadtalasila/IRCLogParser/issues/171).
+1. Use use config object (dictionary) instead of config.py. See [issue #84](https://github.com/prasadtalasila/IRCLogParser/issues/84).
+1. Remove specification of artificial upper bounds on the lists. See [issue #40](https://github.com/prasadtalasila/IRCLogParser/issues/40).
+1. The repository size has grown beyond 100MB, mainly because of increase in the size of test data files. We need to shrink the repository
 1. Use pajek software for hierarchical community detection and visualization of large scale networks.    
-1. Remove percentile cutoff from functions of channel.py. That way, we can complete analysis for all users and then apply different statistical cutoffs as filters (see [issue #175](https://github.com/prasadtalasila/IRCLogParser/issues/175))
 1. Migrate all the plotting requirements from plotly to d3.js, see [issue #108](https://github.com/prasadtalasila/IRCLogParser/issues/108) and [issue #170](https://github.com/prasadtalasila/IRCLogParser/issues/170).
 1. We need a polymorphic graph reduction function, see [issue #179](https://github.com/prasadtalasila/IRCLogParser/issues/179).
-1. Remove repetition of work done by various functions across modules and make the functions composable. See [issue #177](https://github.com/prasadtalasila/IRCLogParser/issues/177), 
 
 
 ## Performance Bottlenecks ##
