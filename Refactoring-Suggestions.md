@@ -6,6 +6,7 @@
 1. Remove percentile cutoff from functions of channel.py. That way, we can complete analysis for all users and then apply different statistical cutoffs as filters (see [issue #175](https://github.com/prasadtalasila/IRCLogParser/issues/175)).
 1. Port correlation analysis from Ubuntu drivers to lib/. See [issue #182](https://github.com/prasadtalasila/IRCLogParser/issues/182).
 1. Modify the heatmap function to work with flexible time range. For now, it only works with days. See [issue #151](https://github.com/prasadtalasila/IRCLogParser/issues/151).
+1. Need efficient data structure for storing keywords in memory and in files.
 1. Use loggers and move the debug messages away from terminal to files, see [issue #74](https://github.com/prasadtalasila/IRCLogParser/issues/74).
 1. Remove repetition of work done by various functions across modules and make the functions composable. See [issue #177](https://github.com/prasadtalasila/IRCLogParser/issues/177), 
 1. Use better data structures (may be radix tree) for nicknames, keywords, chat logs.
