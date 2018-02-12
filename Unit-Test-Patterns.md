@@ -25,6 +25,13 @@ def rec_list_splice(rec_list):
 ```
 In rec_list_splice() function a explicit return is added, even though not required in the code, it helps while writing tests and is coherent with out way of using side_effects.
 
+Whenever rec_list_splice() function is used, we need to take assign the returned value to an appropriate variable.
+```python
+rec_list = util.rec_list_splice(rec_list)
+```
+With the use of the coding conventions put down by the previous two code examples, we are restricting the the mode of arguments to "pass by value", there by avoiding "pass by reference" which becomes difficult to test.
+
+
 ### Mocking print statements
 - Use StringIO to redirect print statements to a python object.
 
