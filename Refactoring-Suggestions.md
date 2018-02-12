@@ -1,4 +1,5 @@
 ### General Refactoring Ideas:
+1. [lib/analysis/user.py](https://github.com/prasadtalasila/IRCLogParser/blob/dev/lib/analysis/user.py) has keyword_clusters() function. The code is incorrect; it needs to be improved.
 1. Move config.py to the directory of user drivers (top level for now). See [issue #178](https://github.com/prasadtalasila/IRCLogParser/issues/178).
 1. Remove plot.ly credentials from config.py. See [issue #187](https://github.com/prasadtalasila/IRCLogParser/issues/187).
 1. Move util functions from channel.py to util.py. See [issue #176](https://github.com/prasadtalasila/IRCLogParser/issues/176).
