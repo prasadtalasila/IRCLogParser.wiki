@@ -30,6 +30,12 @@ mock libraries in Python - [mock](https://pypi.python.org/pypi/mock), [docs for 
 ### Similar Tools ###
 [Codeface](https://siemens.github.io/codeface/index.html#/home) - Framework and web frontend for analysing technical and social aspects of software development. [github](https://github.com/siemens/codeface)    
 
+
+### Data Science Tools ### 
+Prophet - predictions based on time-series data [github](https://github.com/facebook/prophet), [docs](https://facebook.github.io/prophet/)    
+
+
+
 ### General References ###
 [Sphynx](http://www.sphinx-doc.org/) - documentation tool    
 [readthedocs](https://readthedocs.org/) - for hosting sphynx generated documentation    
