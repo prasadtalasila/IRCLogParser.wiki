@@ -2,6 +2,13 @@
 [lisp logs](http://ccl.clozure.com/irc-logs/lisp/), [ScummVM logs](http://www.enderboi.com/index.php),
  [selenium HQ](https://github.com/SeleniumHQ/irc-logs), [grebs](https://irclogs.thegrebs.com/debian/) - largest archive, [infobot](http://infobot.rikers.org/), [botbot](https://botbot.me/), [krijnhoetmer](https://krijnhoetmer.nl/irc-logs/), [ircquark](https://irclog.whitequark.org/), [glob](http://logs.glob.uno/), [ubuntu logs](https://irclogs.ubuntu.com/), [IRC logger](http://irclogger.com/), [openstack logs](http://eavesdrop.openstack.org/irclogs/) - both meeting and channel logs, [echelog](https://echelog.com/), [metabrainz](https://chatlogs.metabrainz.org/), [dig@MIT](http://dig.csail.mit.edu/irc/dig/), [debian - meetbot](http://meetbot.debian.net/), [pingx](http://pingx.net)      
 
+
+### Role Models ###
+igraph - network analysis package (python bindings) [website](http://igraph.org/python/)     
+codeface - analysis of git repositories; developed by Siemens researchers [website](https://siemens.github.io/codeface/index.html#/home), [github](https://github.com/siemens/codeface)    
+pyunicorn - network analysis package for python [web](http://www.pik-potsdam.de/~donges/pyunicorn/), [github](https://github.com/pik-copan/pyunicorn)    
+
+
 ### Network Community Analysis ###
 multinets - JS library for rendering multilayer networks in browser [github](https://github.com/matijapiskorec/multinets) [website](http://matijapiskorec.github.io/multinets/)    
 multinet.js - JS library for multilayer networks from ETH, Zurich [github](https://github.com/sg-dev/multinet.js), [website](https://multinets.io/)    
