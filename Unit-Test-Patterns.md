@@ -54,5 +54,24 @@ With the use of the coding conventions put down by the previous two code example
 - Use the captured output to compare with the expected results.
 - Avoid creating a new file and performing filecmp.
 
+### Mocking modules
+For mocking modules, creating separate mocks for each function is advised, since it gives us the flexibility of not mocking trivial functions. If we create a Mock object for the module itself, then we must provide expected values for each of the function inside a mock.
+
+```python
+    @mock.patch('lib.slack.config.MAX_EXPECTED_DIFF_NICKS', 5000)
+    @mock.patch('lib.slack.config.THRESHOLD_MESSAGE_NUMBER_GRAPH', 0)
+    @mock.patch('lib.slack.config.MINIMUM_NICK_LENGTH', 3)
+    @mock.patch('lib.slack.config.DEBUGGER', True)
+    @mock.patch('lib.slack.util.to_graph', autospec=True)
+    @mock.patch('lib.slack.util.create_connected_nick_list', autospec=True)
+    @mock.patch('lib.slack.util.check_if_msg_line', autospec=True)
+    @mock.patch('lib.slack.util.get_nick_representative', autospec=True)
+    @mock.patch('lib.slack.util.get_year_month_day', autospec=True)
+    @mock.patch('lib.slack.util.get_nick_sen_rec', autospec=True)
+    @mock.patch('lib.slack.util.correctLastCharCR', autospec=True)
+    @mock.patch('lib.slack.util.rec_list_splice', autospec=True)
+
+```
+In the above code, we could have just created a single mock for lib.slack.util, but doing so we are bound to provide returns for every function inside module. The above design seems more flexible and hence should be followed.
 
 ***
