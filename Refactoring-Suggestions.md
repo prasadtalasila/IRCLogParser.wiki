@@ -100,6 +100,7 @@ Generalising the format we can represent the log data as -
    - type can be login message, logout message, channel exit message, a general message (message sent from one user with a specific receiver) , a conversation message (message directed to specific user)
 
 Data Structure: dict with keys as token type.
+Present work prototype: https://github.com/kaushik-rohit/irclog-mirror
 
 ### Message Exchange Graph
 [Line 75 - 79](https://github.com/prasadtalasila/IRCLogParser/blob/master/lib/analysis/network.py#L76) are useless and can be moved outside the for loop.
