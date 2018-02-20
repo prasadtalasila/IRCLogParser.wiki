@@ -17,6 +17,7 @@ pyunicorn - Unified Complex Network and Recurrence Analysis Toolbox [github](htt
 
 ### Visualization ###
 Visualization - [catalogue](http://www.datavizcatalogue.com/index.html), [Mike Bostock](http://mbostock.github.io), [Jeff Heer](http://homes.cs.washington.edu/~jheer/)    
+Open Graph Drawing Framework (OGDF) - [website](http://www.ogdf.net/doku.php), [docs](http://www.ogdf.net/doc-ogdf/) has FM3 algo which helps in layout of large graphs    
 
 Visualization libraries - d3.js, processing.js, p5.js, processing programming language, [survey](https://www.fastcompany.com/3029760/the-five-best-libraries-for-building-data-vizualizations), [processing vs d3](http://bedford.io/blog/performance-comparison/)
 
