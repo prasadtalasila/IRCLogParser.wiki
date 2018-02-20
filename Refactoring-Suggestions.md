@@ -25,6 +25,7 @@
 1. Migrate all the plotting requirements from plotly to d3.js, see [issue #108](https://github.com/prasadtalasila/IRCLogParser/issues/108) and [issue #170](https://github.com/prasadtalasila/IRCLogParser/issues/170).
 1. We need a polymorphic graph reduction function, see [issue #179](https://github.com/prasadtalasila/IRCLogParser/issues/179).
 1. Refactor nicktracker.py. nicks_same_list is initialised to list of list of size max_number_of_diff_nicks. also consider writing the code in a way that a common script could take care of the three programs.
+1. Reduce the input data set sizes for all the tests. This is important because the test/ directory is already 145MB in size.
 
 ## Performance Bottlenecks ##
 The [code base](https://github.com/prasadtalasila/IRCLogParser/tree/dev) has been run on slackware for the month of Jan 2013. Here are a few run time and memory consumption numbers.
