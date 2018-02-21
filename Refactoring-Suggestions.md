@@ -2,6 +2,7 @@
 1. [lib/analysis/user.py](https://github.com/prasadtalasila/IRCLogParser/blob/dev/lib/analysis/user.py) has keyword_clusters() function. The code is incorrect; it needs to be improved.
 1. [lib/slack/analysis/network.py](https://github.com/prasadtalasila/IRCLogParser/blob/dev/lib/slack/analysis/network.py) has a message_number_graph() function which is copied from lib/analysis/network.py, but the code fails for slack logs. We need to fix this problem.
 1. The [reader.py](https://github.com/prasadtalasila/IRCLogParser/blob/master/lib/in_out/reader.py) incorrectly assumes that all months have 31 days; the loops in the reader.py also impose arithmetic relation on dates. It is much better to use a calendar / date module which has abstractions like next day, next month and next year.
+1. The lib.vis.matplotlob_csv_heatmap_generator() function must be renamed to lib.vis.**matplotlib**_csv_heatmap_generator(). The corresponding tests must also change.
 1. Move config.py to the directory of user drivers (top level for now). See [issue #178](https://github.com/prasadtalasila/IRCLogParser/issues/178).
 1. Remove plot.ly credentials from config.py. See [issue #187](https://github.com/prasadtalasila/IRCLogParser/issues/187).
 1. Move util functions from channel.py to util.py. See [issue #176](https://github.com/prasadtalasila/IRCLogParser/issues/176).
