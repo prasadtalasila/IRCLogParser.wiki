@@ -11,6 +11,7 @@
 1. Port correlation analysis from Ubuntu drivers to lib/. See [issue #182](https://github.com/prasadtalasila/IRCLogParser/issues/182).
 1. Modify the heatmap function to work with flexible time range. For now, it only works with days. See [issue #151](https://github.com/prasadtalasila/IRCLogParser/issues/151).
 1. The lib.analysis.network.channel_user_presence_graph_and_csv() function is 270 lines long. It needs to be refactored.
+1. The lib.analysis.channel.conv_len_conv_refr_time() function is 152 lines long. It needs to be refactored.
 1. An inner function lib.analysis.network.compare_spliced_nick() calls an outer function lib.analysis.network.nick_receiver_from_conn_comp(). The order of invocation is incorrect.
 1. Need efficient data structure for storing keywords in memory and in files.
 1. Use loggers and move the debug messages away from terminal to files, see [issue #74](https://github.com/prasadtalasila/IRCLogParser/issues/74).
