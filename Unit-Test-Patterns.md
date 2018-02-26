@@ -77,5 +77,7 @@ In the above code, we could have just created a single mock for lib.slack.util, 
 ***
 
 ### Questions
-1. Where should the mock functions / side effects functions be located? At global level with in a test module or with in a test class?
-1. What should be the naming convention for the variable names of the expected results?
+1. Where should the mock functions/side effects functions be located? At global level within a test module or within a test class?
+2. What should be the naming convention for the variable names of the expected results?
+3. Should the mocks be asserted if they are being called with correct argumnets or correct number of times?
+
