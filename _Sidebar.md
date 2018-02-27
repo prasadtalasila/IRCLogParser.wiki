@@ -11,6 +11,7 @@
     + [PyHamcrest](https://github.com/prasadtalasila/IRCLogParser/wiki/PyHamcrest)
     + [Mock vs Mockito](https://github.com/prasadtalasila/IRCLogParser/wiki/Comparison-of-unittest.mock-and-Mockito-Library)
     + [Test Patterns](https://github.com/prasadtalasila/IRCLogParser/wiki/Unit-Test-Patterns)
+    + [Integration Tests](https://github.com/prasadtalasila/IRCLogParser/wiki/Integration-Tests)
 + [Refactoring Suggestions](https://github.com/prasadtalasila/IRCLogParser/wiki/Refactoring-Suggestions)
 
 ### Miscellaneous
