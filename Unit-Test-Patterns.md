@@ -75,6 +75,12 @@ For mocking modules, creating separate mocks for each function is advised, since
 In the above code, we could have just created a single mock for lib.slack.util, but doing so we are bound to provide returns for every function inside module. The above design seems more flexible and hence should be followed.
 
 ***
+### Exceptions
+1.
+1.
+1.
+
+***
 
 ### Questions
 1. Where should the mock functions/side effects functions be located? At global level within a test module or within a test class?
