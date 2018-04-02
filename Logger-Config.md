@@ -1,0 +1,1 @@
+Best practices for logger module as used in IRCLogParser project.
