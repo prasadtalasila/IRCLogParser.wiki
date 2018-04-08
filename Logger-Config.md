@@ -86,7 +86,7 @@ datefmt=
 ```
 
 ### Configuration in Library
-Libraries should handle log message and it is the user's responsibility to handle log messages. This provides the user's the flexibility to redirect log message's to different handlers and also control the severity of message logged.
+Libraries should log messages and it is the user's responsibility to handle these messages (i.e redirect the logs to desired output stream). This provides the user's the flexibility to redirect log message's to different handlers and also control the severity of message logged.
 
 Keeping this in mind, the library should only add a NULL handler to logger to avoid handler not found error.
 
@@ -94,7 +94,7 @@ Keeping this in mind, the library should only add a NULL handler to logger to av
 import logging
 logging.getLogger('foo').addHandler(logging.NullHandler())
 ```
-### Naming for logger
+### Logger naming and Configuration in `__init__.py` 
 The convention is to name the logger object based on the module. Since logger is now names same as the module, we will know the origin of logged event based on logger name.
 
 ```
@@ -103,8 +103,7 @@ logging.getLogger(__name__).addHandler(logging.NullHandler())
 We use the `__name__` variable to name the logger while configuring the logging in libraries since when the module is imported by user, the logger will be set to module name.
 i.e The value of `__name__` variable is set to module name when the .py file is imported else it is `"__main__"`.
 
-### Placing Logging configuration in __init__.py
-- We can use the `__init__.py` to place our logging configuration in library.
+- Libraries logging configuration can be placed in `__init__.py`.
 - Whenever a module is imported, the code present inside `__init__.py` is executed first and hence any import done in `__init__.py` is available when the module is imported.
 - So our directory structure is with the logging config present in `__init__.py` and hence when user import any module from lib the logger is also present.
 ```
@@ -113,9 +112,54 @@ IRCLogparser/lib/__init__.py
 IRCLogparser/lib/* (other modules)
 ```
 
-### Some Config
+### Guide to Developers for configuring logging
+ 1) A default config ini file has been provided. To be able to see or redirect log messages library users need to either add handlers explicity or use or modify default config.
+2) To be able to use the config file, developers need to include the following code after importing the module.
 
-#### Severity Levels
+```
+lib_directory = os.path.join(os.path.dirname(os.path.realpath(__file__)), "lib")
+fileConfig(os.path.join(lib_directory, 'logging_config.ini'))
+```
+
+#### Modifying Default Config.ini
+- The first important thing to remember is that logger objects are named same as the modules they are used. So to be able to recieve the log messages for a particular module say module A, the config.ini file should have configuration for logger named A.
+```
+[logger_root]
+level=DEBUG
+handlers=stream_handler
+
+[logger_log_download]
+level=DEBUG
+handlers=stream_handler
+qualname=log_download
+```
+
+- In the above code snippet two logger are defined log_download and root. The log_download logger will be used for log_download.py module. Similary other logger objects should be configured.
+
+- The default configuration is to redirect the log messages to a file. This is best suited for our library which also uses stdout to display results.
+
+- To be able to redirect log messages, the logger in config.ini should have a handler associated with it and the handler should be configured with a output stream. The handler object handles the messages and redirect it to output stream.
+
+```
+[logger_log_download]
+level=DEBUG
+handlers=stream_handler
+qualname=log_download
+
+[handler_stream_handler]
+class=StreamHandler
+level=DEBUG
+formatter=formatter
+args=(sys.stderr,)
+
+[formatter_formatter]
+format=%(asctime)s  %(levelname)s -- %(processName)s %(filename)s:%(lineno)s -- %(message)s
+```
+
+- The above code snippet demonstrate how to add a handler and stream to a logger. Every stream handler should also have a formatter which formats the log message to include details like processName, fileName which cause the message and line no.
+
+- The [link](https://docs.python.org/2/library/logging.handlers.html) describes different handler available in logging module.
+
 - Every Severity Level has a value associated with it. If we set severity level as INFO, then all the messages with severity above this level will be printed.
 
 ```
