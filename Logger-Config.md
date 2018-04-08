@@ -95,12 +95,12 @@ import logging
 logging.getLogger('foo').addHandler(logging.NullHandler())
 ```
 ### Naming for logger
-The convention is to name the logger module based on the module. This enable us to know the source of the logged event.
+The convention is to name the logger object based on the module. Since logger is now names same as the module, we will know the origin of logged event based on logger name.
 
 ```
 logging.getLogger(__name__).addHandler(logging.NullHandler())
 ```
-We use the `__name__` variable to name the logger while configuring the logging in Libraries since when the module is imported by user, the logger will be set to module name.
+We use the `__name__` variable to name the logger while configuring the logging in libraries since when the module is imported by user, the logger will be set to module name.
 i.e The value of `__name__` variable is set to module name when the .py file is imported else it is `"__main__"`.
 
 ### Placing Logging configuration in __init__.py
