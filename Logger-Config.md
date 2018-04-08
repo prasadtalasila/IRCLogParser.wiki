@@ -1,1 +1,173 @@
 Best practices for logger module as used in IRCLogParser project.
+
+### Logging vs Print?
+
+The only time that print is a better option than logging is when the goal is to display a help statement for a command line application. Other reasons why logging is better than print:
+
+- The log record, which is created with every logging event, contains readily available diagnostic information such as the file name, full path, function, and line number of the logging event.
+- Events logged in included modules are automatically accessible via the root logger to your application’s logging stream, unless you filter them out.
+- Logging can be selectively silenced by using the method logging.Logger.setLevel() or disabled by setting the attribute logging.Logger.disabled to True.
+
+[This](https://stackoverflow.com/questions/6918493/in-python-why-use-logging-instead-of-print) StackOverflow answer provides good points in favor of logging.
+
+
+### Configuring Logging
+
+- If logging doesn't to be configured heavily and user wishes to use basic configuration then python logging library provides a basicConfig function to configure logging in the code itself.
+```
+import logging
+
+# create logger
+logger = logging.getLogger('simple_example')
+logger.setLevel(logging.DEBUG)
+
+# create console handler and set level to debug
+ch = logging.StreamHandler()
+ch.setLevel(logging.DEBUG)
+
+# create formatter
+formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+
+# add formatter to ch
+ch.setFormatter(formatter)
+
+# add ch to logger
+logger.addHandler(ch)
+```
+- Providing config file (ini, yaml, json)
+The logging config module provides a fileConfig function which can take a .ini, .yaml, or json specification and parse the config from the file.
+```
+import logging
+import logging.config
+
+logging.config.fileConfig('logging.conf')
+
+# create logger
+logger = logging.getLogger('simpleExample')
+
+# 'application' code
+logger.debug('debug message')
+logger.info('info message')
+logger.warn('warn message')
+logger.error('error message')
+logger.critical('critical message')
+```
+
+An example config file is:
+```
+[loggers]
+keys=root,simpleExample
+
+[handlers]
+keys=consoleHandler
+
+[formatters]
+keys=simpleFormatter
+
+[logger_root]
+level=DEBUG
+handlers=consoleHandler
+
+[logger_simpleExample]
+level=DEBUG
+handlers=consoleHandler
+qualname=simpleExample
+propagate=0
+
+[handler_consoleHandler]
+class=StreamHandler
+level=DEBUG
+formatter=simpleFormatter
+args=(sys.stdout,)
+
+[formatter_simpleFormatter]
+format=%(asctime)s - %(name)s - %(levelname)s - %(message)s
+datefmt=
+```
+
+### Configuration in Library
+Libraries should handle log message and it is the user's responsibility to handle log messages. This provides the user's the flexibility to redirect log message's to different handlers and also control the severity of message logged.
+
+Keeping this in mind, the library should only add a NULL handler to logger to avoid handler not found error.
+
+```
+import logging
+logging.getLogger('foo').addHandler(logging.NullHandler())
+```
+### Naming for logger
+The convention is to name the logger module based on the module. This enable us to know the source of the logged event.
+
+```
+logging.getLogger(__name__).addHandler(logging.NullHandler())
+```
+We use the `__name__` variable to name the logger while configuring the logging in Libraries since when the module is imported by user, the logger will be set to module name.
+i.e The value of `__name__` variable is set to module name when the .py file is imported else it is `"__main__"`.
+
+### Placing Logging configuration in __init__.py
+- We can use the `__init__.py` to place our logging configuration in library.
+- Whenever a module is imported, the code present inside `__init__.py` is executed first and hence any import done in `__init__.py` is available when the module is imported.
+- So our directory structure is with the logging config present in `__init__.py` and hence when user import any module from lib the logger is also present.
+```
+IRCLogparser/lib/
+IRCLogparser/lib/__init__.py
+IRCLogparser/lib/* (other modules)
+```
+
+### Some Config
+
+#### Severity Levels
+- Every Severity Level has a value associated with it. If we set severity level as INFO, then all the messages with severity above this level will be printed.
+
+```
+CRITICAL 50
+ERROR 	 40
+WARNING  30
+INFO 	 20
+DEBUG 	 10
+NOTSET 	 0
+```
+- In libraries the configuration is done by users of library and hence severity level is also decided by user.
+
+#### Handlers
+- The Handler class handlers the log messages and direct to correct output stream.
+- The Logging module define several output stream as well which can be used.
+- Again, libraries allow users to define handlers and output streams as per their usage and hence we only add a null handler to loggers to avoid the ``` NO HANDLER FOUND``` Exception.
+
+
+### Examples
+- Let us consider a library module that uses logging. For our example we consider the log_download module.
+[logger_downloader.py](https://github.com/kaushik-rohit/IRCLogParser/blob/log/lib/log_download.py)
+
+- The `lib/__init__.py` file is as follows:-
+```
+# Set default logging handler to avoid "No handler found" warnings.
+import logging
+try # Python 2.7+
+    from logging import NullHandler
+except ImportError:
+    class NullHandler(logging.Handler):
+        def emit(self, record):
+            pass
+
+logging.getLogger(__name__).addHandler(NullHandler())
+```
+- The user should now configure logging when using the log_downloader module to receive log messages
+
+Sample Usage:
+```
+import os
+import datetime
+import logging
+from logging.config import fileConfig
+import lib.log_download as downloader
+
+fileConfig(os.path.join(os.path.dirname(os.path.realpath(__file__)), 'logging_config.ini'))
+
+s_dt = datetime.datetime(2016, 1, 1)
+e_dt = datetime.datetime(2017, 1, 1)
+
+downloader.fetch_logs(s_dt, e_dt, downloader.ubuntu_url, save_dir=os.path.join(os.getcwd(),"logs/ubuntu"))
+```
+### Further Resources
+- https://docs.python.org/2.7/howto/logging.html#configuring-logging
+- http://docs.python-guide.org/en/latest/writing/logging/
