@@ -171,3 +171,4 @@ downloader.fetch_logs(s_dt, e_dt, downloader.ubuntu_url, save_dir=os.path.join(o
 ### Further Resources
 - https://docs.python.org/2.7/howto/logging.html#configuring-logging
 - http://docs.python-guide.org/en/latest/writing/logging/
+- [Requests logging usage](https://github.com/requests/requests/blob/master/requests/__init__.py#L124)
