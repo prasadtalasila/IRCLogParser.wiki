@@ -1,3 +1,8 @@
+TODO:
+1. Instructions to copy the default logger config and modify the same.
+1. Explanation of different Log handlers and way to specify log file location.
+1. Explanation of different log levels
+
 Best practices for logger module as used in IRCLogParser project.
 
 ### Logging vs Print?
