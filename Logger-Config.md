@@ -128,6 +128,7 @@ fileConfig(os.path.join(lib_directory, 'logging_config.ini'))
 ```
 
 #### Modifying Default Config.ini
+- The default config file is located in `lib/logging_config.ini`. Developers can copy and modify the default config file as per their usage requirement.
 - The first important thing to remember is that logger objects are named same as the modules they are used. So to be able to recieve the log messages for a particular module say module A, the config.ini file should have configuration for logger named A.
 ```
 [logger_root]
@@ -140,11 +141,11 @@ handlers=stream_handler
 qualname=log_download
 ```
 
-- In the above code snippet two logger are defined log_download and root. The log_download logger will be used for log_download.py module. Similary other logger objects should be configured.
+- In the above code snippet, two loggers are defined log_download and root. The log_download logger will be used for the `log_download.py` module. Similarly other logger objects should be configured.
 
 - The default configuration is to redirect the log messages to a file. This is best suited for our library which also uses stdout to display results.
 
-- To be able to redirect log messages, the logger in config.ini should have a handler associated with it and the handler should be configured with a output stream. The handler object handles the messages and redirect it to output stream.
+- To be able to redirect log messages, the logger in config.ini should have a handler associated with it and the handler should be configured with an output stream. The handler object handles the messages and redirects it to the output stream.
 
 ```
 [logger_log_download]
@@ -166,6 +167,39 @@ format=%(asctime)s  %(levelname)s -- %(processName)s %(filename)s:%(lineno)s -- 
 
 - The [link](https://docs.python.org/2/library/logging.handlers.html) describes different handler available in logging module.
 
+#### Specifying multiple loggers and handlers
+- Logging library allows users to declare multiple logger object and handlers. Our library assumes a module level logger object. Hence the configuration file has loggers named for every module. If a logger is not defined then the root logger will be used as default.
+- The logging module has a parent-child hierarchy for logger objects with root as the parent and another logger as root children.
+- Also, we can define multiple handlers to be used by different loggers. This allows us to handle logs differently for the different module.
+i.e
+```
+[loggers]
+keys=root, lib.log_download, lib.util
+
+[handlers]
+keys=stream_handler, file_handler
+
+[formatters]
+keys=formatter
+
+[logger_root]
+level=DEBUG
+handlers=stream_handler
+
+[logger_lib.log_download]
+level=DEBUG
+handlers=file_handler
+qualname=lib.log_download
+
+
+[logger_lib.util]
+level=DEBUG
+handlers=stream_handler
+qualname=lib.util
+```
+
+The above code snippet demonstrate defining multiple loggers and handlers.
+
 - Every Severity Level has a value associated with it. If we set severity level as INFO, then all the messages with severity above this level will be printed.
 
 ```
@@ -176,11 +210,11 @@ INFO 	 20
 DEBUG 	 10
 NOTSET 	 0
 ```
-- In libraries the configuration is done by users of library and hence severity level is also decided by user.
+- In libraries, the configuration is done by users of library and hence severity level is also decided by user.
 
 #### Handlers
 - The Handler class handlers the log messages and direct to correct output stream.
-- The Logging module define several output stream as well which can be used.
+- The Logging module defines several output stream as well which can be used.
 - Again, libraries allow users to define handlers and output streams as per their usage and hence we only add a null handler to loggers to avoid the ``` NO HANDLER FOUND``` Exception.
 
 
