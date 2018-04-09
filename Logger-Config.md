@@ -1,9 +1,3 @@
-TODO:
-1. Instructions to copy the default logger config and modify the same.
-1. Explanation of different Log handlers and way to specify log file location.
-1. Explanation of different log levels
-1. Explanation for setting different (file) handlers for different loggers
-
 Best practices for logger module as used in IRCLogParser project.
 
 ### Logging vs Print?
@@ -200,6 +194,7 @@ qualname=lib.util
 
 The above code snippet demonstrate defining multiple loggers and handlers.
 
+#### Severity level
 - Every Severity Level has a value associated with it. If we set severity level as INFO, then all the messages with severity above this level will be printed.
 
 ```
@@ -210,16 +205,26 @@ INFO 	 20
 DEBUG 	 10
 NOTSET 	 0
 ```
-- In libraries, the configuration is done by users of library and hence severity level is also decided by user.
+- In libraries, the configuration is done by users of library and hence severity level is also decided by the user.
+
+##### What Severity Level to use?
+- Generally while executing the code the logging level should be set to WARNING so that user is able to receive any possible failure. The warning can help in identifying the cause of an ERROR.
+- While debugging i.e when you encounter an error with the code and don't know the cause of the error, the severity level to be used is DEBUG.
+- INFO provides information about the task being performed in the functions and can be useful in scenarios when performing analysis for longer durations which can run for a long time and INFO logs may provide the current progress or what is being currently executed.
+- ERROR - These logs messages when the current execution cannot proceed any further.
+- CRITICAL - The critical messages are those that occur if there is data corruption or loss.
+The following [link](https://stackoverflow.com/questions/2031163/when-to-use-the-different-log-levels) has the further resources for using different log levels.
 
 #### Handlers
 - The Handler class handlers the log messages and direct to correct output stream.
+- Generally we prefer logs to be redirected to files since the stdout can be polluted with lot of different informations.
+- The [python docs](https://docs.python.org/2/library/logging.handlers.html) explains different handlers present their functionality.
 - The Logging module defines several output stream as well which can be used.
 - Again, libraries allow users to define handlers and output streams as per their usage and hence we only add a null handler to loggers to avoid the ``` NO HANDLER FOUND``` Exception.
 
 
 ### Examples
-- Let us consider a library module that uses logging. For our example we consider the log_download module.
+- Let us consider a library module that uses logging. For our example, we consider the log_download module.
 [logger_downloader.py](https://github.com/kaushik-rohit/IRCLogParser/blob/log/lib/log_download.py)
 
 - The `lib/__init__.py` file is as follows:-
