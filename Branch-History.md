@@ -9,11 +9,3 @@ Personal working branch of Prasad Talasila. You can safely ignore this branch.
 
 ## gh-pages
 Hosts the `sphinx` documentation auto-generated in travis. No manual commits on this branch.
-
-## v.\*.\*
-
-All the version releases. For example `v1.0.0`
-
-
-## pip-broken
-This branch contains code that corresponds to Rohan Goel's attempts at generating a PIP package. It was an unsuccessful attempt. We shall get back to this at a later stage. For now, the code has to be downloaded and run as is; coders can still include the modules in IRCLogParser in their code base.
