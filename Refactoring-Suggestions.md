@@ -1,4 +1,5 @@
 ### General Refactoring Ideas:
+1. Use os.path.join() function to create paths in the drivers.
 1. [lib/analysis/user.py](https://github.com/prasadtalasila/IRCLogParser/blob/dev/lib/analysis/user.py) has keyword_clusters() function. The code is incorrect; it needs to be improved.
 1. [lib/slack/analysis/network.py](https://github.com/prasadtalasila/IRCLogParser/blob/dev/lib/slack/analysis/network.py) has a message_number_graph() function which is copied from lib/analysis/network.py, but the code fails for slack logs. We need to fix this problem.
 1. The [reader.py](https://github.com/prasadtalasila/IRCLogParser/blob/master/lib/in_out/reader.py) incorrectly assumes that all months have 31 days; the loops in the reader.py (lines-53 to 62) also impose arithmetic relation on dates. It is much better to use a calendar / date module which has abstractions like next day, next month and next year.
