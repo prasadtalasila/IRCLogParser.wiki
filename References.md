@@ -7,7 +7,7 @@
 igraph - network analysis package (python bindings) [website](http://igraph.org/python/)     
 codeface - analysis of git repositories; developed by Siemens researchers [website](https://siemens.github.io/codeface/index.html#/home), [github](https://github.com/siemens/codeface)    
 pyunicorn - network analysis package for python [web](http://www.pik-potsdam.de/~donges/pyunicorn/), [github](https://github.com/pik-copan/pyunicorn)    
-
+superseriousstats - Create a webpage with statistics out of various types of IRC logs. [github](https://github.com/tommyrot/superseriousstats), [website](http://sss.dutnie.nl/), [sample stats](https://www.raylu.net/irc/learnprogramming.html)    
 
 ### Network Community Analysis ###
 multinets - JS library for rendering multilayer networks in browser [github](https://github.com/matijapiskorec/multinets) [website](http://matijapiskorec.github.io/multinets/)    
